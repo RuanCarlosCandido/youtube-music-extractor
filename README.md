@@ -313,8 +313,9 @@ conservative exact-normalized match, **not** audio fingerprinting or fuzzy AI
 matching.
 
 **Preferred metadata:** when multiple occurrences match, choose the most
-complete **Deezer** entry as the canonical title/artist/album (if present),
-otherwise choose the most complete YouTube entry. Each occurrence keeps its
+complete entry, preferring **Deezer** when completeness is tied. Missing
+canonical album or URL fields are filled from another matching occurrence
+when available. Each occurrence keeps its
 provider, playlist ID/title, position, track/video URL and provider-specific
 IDs. Even if the same recording appears in several lists on either platform,
 those memberships remain inspectable.
