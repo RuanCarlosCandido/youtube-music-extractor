@@ -220,7 +220,7 @@ also supports attaching to a **running Chrome with a local debugging port**:
 mkdir -p ~/.local/share/deezer-playlist-backup/chrome-cdp
 google-chrome --remote-debugging-address=127.0.0.1 --remote-debugging-port=9222 \
   --user-data-dir="$HOME/.local/share/deezer-playlist-backup/chrome-cdp" \
-  'https://www.deezer.com/pt/library/playlists'
+  'https://www.deezer.com/br/playlist/15470517361'
 
 # Sign into Deezer in this Chrome window, then from the project:
 make deezer-cdp
@@ -246,18 +246,28 @@ References:
 - https://playwright.dev/python/docs/api/class-browsertype#browser-type-connect-over-cdp
 
 
-### Deezer direct-page count limitation (2026-10-16)
+### Deezer metadata and validation (December 2026)
 
-The Deezer playlist page currently exposes its title through a hidden
-`#naboo_playlist_title`, but the attempted header selectors did **not** expose
-a reliable total track count. The previous `h1` visible wait and subsequent
-header-count requirement broke direct-page extraction. Those gates have been
-removed. The extractor now starts scrolling as soon as track rows exist,
-performs three slow passes, and rejects gaps between observed ARIA indices.
+The live Deezer playlist page exposes its title via
+`[data-testid="masthead"] h2` and its declared track count in
+`[data-testid="masthead"] li p` (e.g. `19 faixas` or
+`1.590 faixas`). These selectors were identified by inspecting the
+authenticated browser's actual DOM, including playlists Forró and Metal/Rock.
 
-**Important:** contiguous observed positions alone do **not** prove that the
-last song was captured. Until an independent count source is implemented,
-these local Deezer snapshots are marked `status: unverified` and the normal
-publisher refuses to push them to Drive or GitHub. Do not treat this as a
-complete, verified backup or manually change the status. The 15 URL allowlist
-remains enforced and the library grid is never visited.
+The exporter visits only the 15 explicitly configured playlist URLs and
+requires a valid masthead title and **exactly one** matching track-count label.
+It then scrolls the virtualized table with existing delays and retry passes;
+the collected track count and **1-based contiguous ARIA row positions** must
+match the declared total. Otherwise extraction fails before saving a
+successful snapshot. A matching snapshot gets `status: complete` and can
+be published; old `unverified` snapshots remain unchanged and blocked.
+
+```bash
+# With the separate Chrome debugging instance already running and logged in:
+make deezer-cdp
+make deezer-publish
+```
+
+The extraction has not been live-tested by the automation author against all
+15 authenticated playlist pages. Run `make test` and confirm the next local
+snapshot is marked `complete` before publishing.
