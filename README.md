@@ -296,6 +296,28 @@ The extraction has not been live-tested by the automation author against all
 snapshot is marked `complete` before publishing.
 
 
+## Offline genre labels (optional enrichment)
+
+The consolidation now reads **versioned genre maps** in \`metadata/\` and
+exports \`genres\`, \`genre_status\`, \`genre_source\`, \`genre_level\`, and
+\`genre_reviewed_by\` in the unified CSV/JSON. It never invokes AI or
+external music databases. Unknown artists remain unclassified, and **backups
+do not stop**.
+
+\`\`\`bash
+make genres-validate   # verify maps and broad genre taxonomy
+make genres-pending    # export new-artist work queue for Codex
+make genres-review     # export unreviewed AI decisions for another AI
+\`\`\`
+
+Use the Codex prompts and workflow documented in
+**[docs/GENRES.md](docs/GENRES.md)**. An AI's genre is \`inferred\`;
+independent AI review is recorded separately and does not imply human
+confirmation. Accepted mappings persist across backups, so only new artists
+and song-level exceptions need attention. After updating maps, use
+\`make consolidate && make consolidate-publish\` to publish a *new* enriched
+snapshot without querying Deezer/YouTube again.
+
 ## Unified Deezer + YouTube catalogue (deduplication)
 
 The **raw source backups remain immutable and unchanged**. After at least one
