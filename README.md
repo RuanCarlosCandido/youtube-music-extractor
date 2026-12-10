@@ -144,3 +144,124 @@ git check-ignore -v data/snapshots/20261015T211801990509Z/songs.json
 
 For the first failed publication, `make publish` retries the latest snapshot.
 Do not run `make backup` again merely to retry the GitHub step.
+
+
+## Deezer library backup (browser automation, 15 explicitly selected playlists)
+
+This is a **separate** source from the 17 YouTube playlists. The exporter
+uses the **15 explicitly approved playlist IDs** in `SELECTED_PLAYLIST_IDS`
+inside `export_deezer.py`. It navigates **directly** to each listed playlist URL, reading its title and
+expected track count from that playlist page; the library grid is never opened. Followed/editorial or
+algorithmically suggested playlists are **not** exported, even if visible in
+the library. If any configured playlist cannot be opened or its own header has no usable
+track count, the export fails rather than silently publishing a partial inventory.
+New personal playlists must be added to the allowlist manually. Listening
+history and favorite tracks outside playlists are not exported.
+
+Prerequisite: Python 3.10+ and Playwright's Chromium browser.
+
+```bash
+make deezer-login    # once: open Chromium, sign in to Deezer, press Enter
+make deezer-run      # export the 15 selected Deezer playlists to a local snapshot
+make deezer-publish  # publish latest verified Deezer snapshot (Drive + current Git branch)
+make deezer-backup   # auto-launch Chrome CDP, export, then publish verified snapshot
+make test
+```
+
+Deezer's login is held in a **dedicated persistent Chromium profile** at
+`~/.local/share/deezer-playlist-backup/browser` (outside this repository).
+**Never copy or commit that directory, browser cookies, or passwords.**
+When Deezer expires your session, run `make deezer-login` again. Headless
+export is optional via `.venv/bin/python export_deezer.py --headless`;
+headful mode is the default for easier debugging. Captcha/login protections
+must be resolved interactively.
+
+Deezer local snapshots are stored in
+`~/backups/youtube-music-extractor/deezer/<timestamp>/`, optionally overridden
+with `DEEZER_SNAPSHOT_DIR`. The publisher keeps providers separate:
+
+- Local: `~/backups/youtube-music-extractor/deezer/<timestamp>/`
+- Drive: `gdrive:youtube-music-extractor/deezer/snapshots/<timestamp>/`
+- GitHub (current branch): `data/deezer/snapshots/<timestamp>/`
+
+Every Deezer snapshot contains `songs.json`, `songs.csv` and SHA-256
+`manifest.json`. It preserves playlist ID, playlist title, position,
+displayed track title, artist, album, and a track URL when exposed in the DOM.
+Diff counts use title/artist/album/playlist because stable Deezer track IDs are
+**not guaranteed by this interface**. This preserves metadata, not audio.
+
+**Completeness is fail-closed:** the exporter checks each playlist's displayed
+track count against rows extracted, requires contiguous ARIA indices, and will
+not create a successful snapshot after a partial extraction. A change to the
+Deezer web DOM, transient loading problems, a playlist changed during the run,
+or a login expiry may therefore require manually inspecting and rerunning.
+The selected playlist catalog is fixed in the code; every configured URL must
+load and expose an authoritative count to pass validation.
+
+**Do not run YouTube `make publish` to publish Deezer snapshots.**
+Use `make deezer-publish`. Drive OAuth is still best-effort due to the
+previously documented Testing-mode refresh token expiration. Published
+snapshots on this public GitHub repository reveal playlist titles and listening
+interests; consider repository visibility before using this feature.
+
+This uses the rendered Deezer interface, not an official Deezer API. Selectors
+may need maintenance when the website changes. It intentionally makes no
+attempt to bypass authentication, CAPTCHA, rate limits or access controls.
+
+
+### Chrome via CDP (automatic startup on Linux)
+
+The recommended workflow reuses a dedicated Chrome profile. Both commands
+check for CDP on the loopback-only port 9222 and **launch Chrome automatically**
+when it is not running:
+
+```bash
+make deezer-cdp     # local extraction, no publishing
+make deezer-backup  # local extraction, then verified publication
+```
+
+If the separate Chrome profile has never been authenticated, sign into Deezer
+in the window opened by the command, then rerun it. The session is normally
+preserved in `~/.local/share/deezer-playlist-backup/chrome-cdp`; no passwords
+or cookies are copied into the repository.
+
+To override the browser executable, set `DEEZER_CHROME_BIN`. If a Chrome
+window using this same profile is already running **without** debugging enabled,
+close that window before retrying: Chrome may otherwise reuse that process and
+never open the CDP port.
+
+**Security:** Chrome 136+ requires a non-default data directory for debugging.
+The CDP port is bound to 127.0.0.1, but other local processes can reach it.
+Close the separate browser window when it is no longer needed; do not expose
+port 9222 over a network. The exporter opens/closes its own tab and leaves
+the Chrome process open for subsequent runs.
+
+References:
+- https://developer.chrome.com/blog/remote-debugging-port/
+- https://playwright.dev/python/docs/api/class-browsertype#browser-type-connect-over-cdp
+
+### Deezer metadata and validation (December 2026)
+
+The live Deezer playlist page exposes its title via
+`[data-testid="masthead"] h2` and its declared track count in
+`[data-testid="masthead"] li p` (e.g. `19 faixas` or
+`1.590 faixas`). These selectors were identified by inspecting the
+authenticated browser's actual DOM, including playlists Forró and Metal/Rock.
+
+The exporter visits only the 15 explicitly configured playlist URLs and
+requires a valid masthead title and **exactly one** matching track-count label.
+It then scrolls the virtualized table with existing delays and retry passes;
+the collected track count and **1-based contiguous ARIA row positions** must
+match the declared total. Otherwise extraction fails before saving a
+successful snapshot. A matching snapshot gets `status: complete` and can
+be published; old `unverified` snapshots remain unchanged and blocked.
+
+```bash
+# Automatically launch/reuse the separate Chrome CDP session:
+make deezer-cdp
+make deezer-publish
+```
+
+The extraction has not been live-tested by the automation author against all
+15 authenticated playlist pages. Run `make test` and confirm the next local
+snapshot is marked `complete` before publishing.
