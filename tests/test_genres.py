@@ -106,6 +106,20 @@ class GenreClassificationTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "only human/manual"):
                 load_maps(a, t, g)
 
+    def test_duplicate_map_keys_are_rejected(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            a = root / "artist_genres.json"
+            t = root / "track_genres.json"
+            g = root / "genre_taxonomy.json"
+            a.write_text('{"schema_version":1,"artists":{"metallica":{"genres":["Metal"],'
+                         '"status":"inferred","source":"ai"},'
+                         '"metallica":{"genres":["Rock"],"status":"inferred","source":"ai"}}}')
+            t.write_text('{"schema_version":1,"tracks":{}}')
+            g.write_text('{"schema_version":1,"genres":["Metal","Rock"]}')
+            with self.assertRaisesRegex(ValueError, "Duplicate JSON key"):
+                load_maps(a, t, g)
+
     def test_invalid_genre_and_non_normalized_artist_rejected(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
