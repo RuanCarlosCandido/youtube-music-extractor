@@ -22,7 +22,7 @@ OUTPUT_ROOT = Path(os.getenv("CONSOLIDATED_SNAPSHOT_DIR", str(Path.home() / "bac
 FIELDS = ("music_title", "artist", "album", "primary_provider", "primary_url",
           "occurrence_count", "providers", "playlist_count", "sources")
 VIDEO_SUFFIX = re.compile(
-    r"\s*[\[(](?:official\s+)?(?:music\s+)?video(?:\s+clip)?[\])]\s*$",
+    r"\s*(?:\(|\[)(?:official\s+)?(?:music\s+)?video(?:\s+clip)?(?:\)|\])\s*$",
     re.I
 )
 TOPIC_SUFFIX = re.compile(r"\s*-\s*topic\s*$", re.I)
@@ -126,6 +126,20 @@ def consolidate(deezer_rows, youtube_rows):
             "playlist_count": len(playlists),
             "sources": sources,
         })
+    # Unmatchable entries must still appear in the unified list as independent
+    # records; never discard private/deleted items or tracks with sparse data.
+    for item in unmatched:
+        songs.append({
+            "music_title": item["music_title"],
+            "artist": item["artist"],
+            "album": item["album"],
+            "primary_provider": item["provider"],
+            "primary_url": item["url"],
+            "occurrence_count": 1,
+            "providers": [item["provider"]],
+            "playlist_count": 1,
+            "sources": [item],
+        })
     songs.sort(key=lambda r: (normalize(r["artist"]), normalize(r["music_title"]),
                               r["primary_provider"]))
     return songs, unmatched
@@ -162,6 +176,7 @@ def save_catalogue(root, songs, unmatched, sources):
             "matched_occurrences": sum(x["occurrence_count"] for x in songs),
             "unmatched_occurrences": len(unmatched),
             "removed_duplicates": sum(x["occurrence_count"] - 1 for x in songs),
+            "matching_policy": "normalized_title_and_artist_conservative_v1",
             "input_snapshots": {provider: {
                 "timestamp": source["timestamp"], "sha256": source["sha256"],
                 "path": source["path"]
@@ -205,10 +220,12 @@ def main(argv=None):
     deezer, d_meta = load_source("deezer", args.deezer_snapshot)
     youtube, y_meta = load_source("youtube", args.youtube_snapshot)
     songs, unmatched = consolidate(deezer, youtube)
+    if len(deezer) + len(youtube) != sum(s["occurrence_count"] for s in songs):
+        raise ValueError("Consolidation lost or duplicated an input occurrence")
     target = save_catalogue(OUTPUT_ROOT, songs, unmatched,
                             {"deezer": d_meta, "youtube": y_meta})
     print(f"Unified catalogue: {target}")
-    print(f"Unique songs: {len(songs)}; duplicates collapsed: "
+    print(f"Unified entries: {len(songs)}; duplicates collapsed: "
           f"{sum(s['occurrence_count'] - 1 for s in songs)}; "
           f"unmatched/incomplete: {len(unmatched)}")
     return 0
