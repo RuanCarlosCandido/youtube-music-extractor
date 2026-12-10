@@ -142,9 +142,19 @@ def pending_artists(songs, maps, limit_samples=5):
 
 
 def review_candidates(songs, maps):
+    """Review inferred decisions not yet audited by a second AI, both levels."""
     counts = Counter(normalize(s.get("artist")) for s in songs)
-    return [{"artist_key": key, "genres": value["genres"],
-             "status": value["status"], "source": value["source"],
-             "reviewed_by": value.get("reviewed_by"), "song_count": counts.get(key, 0)}
-            for key, value in sorted(maps["artists"].items())
-            if value["status"] == "inferred" and not value.get("reviewed_by")]
+    items = [{"level": "artist", "key": key, "genres": value["genres"],
+              "status": value["status"], "source": value["source"],
+              "reviewed_by": value.get("reviewed_by"),
+              "song_count": counts.get(key, 0)}
+             for key, value in sorted(maps["artists"].items())
+             if value["status"] == "inferred" and not value.get("reviewed_by")]
+    items += [{"level": "track", "key": key, "genres": value["genres"],
+               "status": value["status"], "source": value["source"],
+               "reviewed_by": value.get("reviewed_by"),
+               "song_count": sum(track_key(s.get("artist"), s.get("music_title")) == key
+                                 for s in songs)}
+              for key, value in sorted(maps["tracks"].items())
+              if value["status"] == "inferred" and not value.get("reviewed_by")]
+    return items
