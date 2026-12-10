@@ -118,9 +118,9 @@ def consolidate(deezer_rows, youtube_rows):
                             if primary["provider"] == "youtube" else primary["music_title"]),
             "artist": (youtube_artist(primary["artist"])
                        if primary["provider"] == "youtube" else primary["artist"]),
-            "album": primary["album"],
+            "album": primary["album"] or next((x["album"] for x in sources if x["album"]), ""),
             "primary_provider": primary["provider"],
-            "primary_url": primary["url"],
+            "primary_url": primary["url"] or next((x["url"] for x in sources if x["url"]), ""),
             "occurrence_count": len(sources),
             "providers": sorted({s["provider"] for s in sources}),
             "playlist_count": len(playlists),
