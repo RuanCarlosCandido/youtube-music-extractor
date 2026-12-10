@@ -85,10 +85,10 @@ def record(provider, row):
 
 
 def priority(source):
-    # Prefer Deezer's curated title, artist, album; prefer populated metadata.
+    # Prefer the most complete entry; when equally complete, prefer Deezer.
     filled = sum(bool(str(source.get(key) or "").strip())
                  for key in ("music_title", "artist", "album", "url"))
-    return (source["provider"] == "deezer", filled)
+    return (filled, source["provider"] == "deezer")
 
 
 def consolidate(deezer_rows, youtube_rows):
@@ -109,7 +109,7 @@ def consolidate(deezer_rows, youtube_rows):
     songs = []
     for sources in groups.values():
         # Stable sort: best metadata first, then provider/playlist/position.
-        sources.sort(key=lambda s: (-int(priority(s)[0]), -priority(s)[1],
+        sources.sort(key=lambda s: (-priority(s)[0], -int(priority(s)[1]),
                                     s["provider"], s["playlist_id"], s["position"]))
         primary = sources[0]
         playlists = sorted({(s["provider"], s["playlist_id"]) for s in sources})
