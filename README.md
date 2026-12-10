@@ -1,6 +1,6 @@
-# YouTube Music Extractor
+# Music Library Backup — YouTube + Deezer
 
-Backs up only the **17 explicitly selected public playlists** in `export_youtube_music.py`. No account-wide playlist discovery is attempted.
+Backs up 17 explicitly selected YouTube playlists and 15 explicitly selected Deezer playlists, then produces one consolidated, deduplicated music catalogue. No account-wide playlist discovery is attempted.
 
 ## Storage design
 
@@ -44,18 +44,47 @@ You do **not** need to put a Google API key, OAuth client ID, or refresh token i
 
 Official reference: https://rclone.org/drive/#making-your-own-client-id
 
-## Commands
+## Commands (default full pipeline)
+
+`make run` is the **single entry point** for a complete backup. It executes
+the following operations **in order**, failing fast if an extraction or
+consolidation step fails:
+
+1. Extract and validate all 17 YouTube playlists using the API key.
+2. Automatically start/reuse isolated Chrome CDP and extract/validate all 15 Deezer playlists.
+3. Build the unified, deduplicated catalogue from the two new local snapshots.
+4. Publish the YouTube, Deezer and consolidated snapshots to GitHub and to
+   Google Drive when the configured rclone remote is available.
+
+The three local snapshots are created and validated before publication starts.
+Publishing does not rerun any extraction. Snapshot files remain immutable.
+A Google Drive failure is reported but, per the existing publisher policy,
+does not block GitHub publishing; inspect each destination status in the logs.
 
 ```bash
-make test      # Run unit tests
-make run       # Fetch YouTube metadata and write a validated local snapshot
-make publish   # Copy latest valid snapshot to Google Drive and commit/push it to GitHub
-make backup    # Both steps\nmake retry-drive  # Retry uploading the latest existing snapshot to Drive ONLY
+make run                 # DEFAULT: all sources + consolidation + publication
+make backup              # Alias for make run
+make test                # Run unit tests
+
+make youtube-run         # YouTube extraction only
+make youtube-backup      # YouTube extraction + publication
+make publish             # Publish latest verified YouTube snapshot
+make deezer-cdp          # Deezer extraction only (auto-starts Chrome)
+make deezer-backup       # Deezer extraction + publication
+make deezer-publish      # Publish latest verified Deezer snapshot
+make consolidate         # Consolidate existing local snapshots, without new API calls
+make consolidate-backup  # Consolidate + publish
+make consolidate-publish # Publish latest verified unified snapshot
+make retry-drive         # Retry latest YouTube snapshot upload to Drive only
 ```
 
-The GitHub publisher commits **only** its `data/snapshots/<timestamp>/` directory to the currently checked-out branch. It does not merge into `main` or force push. For a protected `main`, use a dedicated backup branch and review PRs. The snapshots published to any public GitHub branch are publicly accessible.
+The GitHub publisher commits **only** its validated snapshot files to the
+currently checked-out branch. It does not merge branches or force push.
+For protected `main`, use a backup branch and review PRs. Files published to
+public GitHub branches can reveal listening interests.
 
-Do not configure rclone `sync` or `purge`: the publisher deliberately uses `copy --immutable`, retaining historical backups and failing on unexpected overwrite differences. A remote service outage will not delete the local copy.
+Do not configure rclone `sync` or `purge`: the publisher deliberately uses
+`copy --immutable`, retaining historical backups.
 
 ## Cost estimate and quota
 
@@ -164,7 +193,7 @@ Prerequisite: Python 3.10+ and Playwright's Chromium browser.
 make deezer-login    # once: open Chromium, sign in to Deezer, press Enter
 make deezer-run      # export the 15 selected Deezer playlists to a local snapshot
 make deezer-publish  # publish latest verified Deezer snapshot (Drive + current Git branch)
-make deezer-backup   # auto-launch Chrome CDP, export, then publish verified snapshot
+make deezer-backup   # Deezer-only extraction and publication; make run does everything
 make test
 ```
 
