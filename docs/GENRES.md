@@ -173,3 +173,153 @@ For difficult cases, prefer not to assert a song-level override without clear
 evidence. An inferred genre is a convenient search label, not a guarantee
 of musical identity. Classification completeness and accuracy are different
 metrics.
+
+
+## Repeatable AI classification and independent audit (field-tested runbook)
+
+This is the reproducible procedure used for the first real classification on
+**2026-12-10**, not a background task, automated LLM API, or mandatory part
+of `make run`. The Codex CLI ran locally using interactive instructions,
+and a **separate fresh Codex session** reviewed the results. Prefer a different
+model for the audit when available.
+
+### Baseline and observed results (2026-12-10)
+
+| Stage | Observed output |
+| --- | --- |
+| Sources | 17 YouTube + 15 Deezer curated playlists |
+| Unified catalogue | 2,895 unique entries; 1,032 duplicated occurrences collapsed; 25 unmatchable/incomplete occurrences retained |
+| Initial pending queue | 1,251 artist keys |
+| First Codex pass | 1,054 artist entries inferred; 197 left unknown (five batches) |
+| Song coverage | 2,624/2,895 (90.6%) inferred; 271 unknown |
+| Independent audit | 1,054 entries examined in 11 batches: 977 accepted unchanged, 11 corrected, 66 doubtful |
+| Persisted audit status | 988 entries marked `reviewed_by: second_ai`; 66 remain unmarked, with provisional genres |
+| Automated validation | 49 unit tests passed, `make genres-validate` and `git diff --check` passed |
+| Published enriched snapshot | `20261210T210403287685Z` |
+
+The review log is versioned as
+[`docs/genre-second-review-20261210.csv`](genre-second-review-20261210.csv).
+These are **coverage and audit outcomes**, not independently measured
+classification accuracy. All 2,624 mapped songs remain `inferred`.
+
+### Initial classification or later incremental updates
+
+Run from the project root:
+
+```bash
+git pull --ff-only
+make genres-validate
+make test
+make genres-pending
+codex
+```
+
+The pending queue's exact path is printed by `make genres-pending`, under
+`~/backups/youtube-music-extractor/genre-reports/`.
+For a large queue, break the work into numbered batches and count the
+outcomes; do not allow silent skipping. In Codex, use:
+
+> Read docs/GENRES.md and the most recent pending-*.json report. Review
+> artist names and the song/album examples in manageable, accounted batches.
+> Assign only broad genres from metadata/genre_taxonomy.json. Modify
+> metadata/artist_genres.json for genuinely identified artists; use
+> metadata/track_genres.json only for warranted song-specific exceptions.
+> New AI decisions MUST use source="ai", status="inferred",
+> reviewed_by=null. Do not override existing classifications, particularly
+> human confirmed values; avoid guessing on ambiguous names or third-party
+> uploader channels. If a candidate cannot be identified, leave it unknown.
+> Run make genres-validate, make test and git diff --check. Report batch
+> totals, classifications created, undecided cases, and actual files changed.
+> Do not extract, publish, commit or push.
+
+### Second-AI audit (fresh context)
+
+```bash
+make genres-review
+codex
+```
+
+Choose a fresh session and, if available, a model different from the
+initial classifier. This process is **not** simply a bulk status update.
+Give Codex this instruction:
+
+> Read docs/GENRES.md, metadata/artist_genres.json,
+> metadata/genre_taxonomy.json, metadata/track_genres.json, the most
+> recent review-*.json file and the corresponding consolidated catalogue
+> when extra song/album evidence is needed. Independently assess each
+> queued genre assignment in explicitly counted batches. Identify
+> likely mismatches, homonyms, channel attribution issues and taxonomy
+> boundary cases. Record outcomes (unchanged, corrected, doubtful) and
+> rationale in a durable CSV review log. Correct only justified errors;
+> mark reviewed_by="second_ai" **only** for individually checked,
+> acceptable entries. Leave doubtful cases unmarked and explain why.
+> Keep source="ai" and status="inferred" for every AI-created/AI-reviewed
+> entry. Do not overwrite manual confirmed entries. Run
+> make genres-validate, make test and git diff --check, and report the
+> counts. Do not run backups, publish, commit or push.
+
+Then inspect the changes and remaining queue:
+
+```bash
+make genres-validate
+make test
+git diff --check
+git status --short
+make genres-review
+```
+
+The first real audit deliberately left 66 doubtful artist mappings
+without `reviewed_by`. The current queue therefore includes them again,
+even though they were examined; it cannot represent "reviewed but
+inconclusive" separately. Do not blindly mark the queue empty.
+
+### Accept, persist and distribute the updated catalogue
+
+After human inspection of the AI changes and audit log, commit only intended
+source metadata and evidence:
+
+```bash
+git add metadata/artist_genres.json metadata/track_genres.json
+# Optionally add an actual new review CSV in docs/, if produced and vetted
+git diff --cached --check
+git commit -m "data: update audited music genre mappings"
+git push origin main
+make consolidate
+```
+
+Inspect the newest local consolidated snapshot's `manifest.json` and
+`genre_coverage` (the `make consolidate` output prints its path), then
+publish **only the new consolidated snapshot**:
+
+```bash
+make consolidate-publish
+```
+
+Do not run `make run` solely to apply changed labels: it unnecessarily
+re-queries YouTube and Deezer. Normal subsequent backups automatically
+reuse the saved maps. If Google Drive OAuth fails, check
+`rclone lsd gdrive:`; reconnect with `rclone config reconnect gdrive:`
+and choose **No** for Shared Drive for the configured personal-drive
+remote. For a drive-only consolidated retry, load `.env` and use
+`publish_backups.py --provider consolidated --drive-only` rather than
+`make retry-drive` (which targets YouTube by default).
+
+### Known limitations identified in the first review
+
+- `artist_genres.json` keys depend on normalized display names, not
+  durable canonical artist IDs. Aliases such as `alice in chains` and
+  `aliceinchains` can split one artist; misleading upload/channel labels
+  can create false identities. Validate the metadata source before
+  resolving such cases.
+- A default artist-level genre can misdescribe a particular song; track
+  overrides exist but are not automatic.
+- A 25-label taxonomy has unavoidable boundary cases (e.g. ragtime /
+  Scott Joplin). Avoid silently forcing an arbitrary label.
+- `inferred` plus `reviewed_by: null` conflates not-yet-reviewed with
+  evaluated-but-doubtful. A future schema revision could add a distinct
+  `needs_attention` review state without rewriting historical snapshots.
+- Coverage counts mapped tracks, **not genre accuracy** or exhaustive
+  consideration by a downstream language model. For comprehensive
+  metal-only analysis, first filter `songs.csv` deterministically by the
+  `genres` column and report remaining `unknown` entries.
+
