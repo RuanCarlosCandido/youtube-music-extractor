@@ -311,7 +311,9 @@ make genres-review     # export unreviewed AI decisions for another AI
 ```
 
 Use the Codex prompts and workflow documented in
-**[docs/GENRES.md](docs/GENRES.md)**. An AI's genre is `inferred`;
+**[docs/GENRES.md](docs/GENRES.md)**, including the field-tested
+**[initial classification and independent audit runbook](docs/GENRES.md#repeatable-ai-classification-and-independent-audit-field-tested-runbook)**
+with batch accounting, validation, review records, and safe publication steps. An AI's genre is `inferred`;
 independent AI review is recorded separately and does not imply human
 confirmation. Accepted mappings persist across backups, so only new artists
 and song-level exceptions need attention. After updating maps, use
