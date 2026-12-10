@@ -265,3 +265,68 @@ make deezer-publish
 The extraction has not been live-tested by the automation author against all
 15 authenticated playlist pages. Run `make test` and confirm the next local
 snapshot is marked `complete` before publishing.
+
+
+## Unified Deezer + YouTube catalogue (deduplication)
+
+The **raw source backups remain immutable and unchanged**. After at least one
+**complete** snapshot exists for each provider, create a third, consolidated
+snapshot locally:
+
+```bash
+make consolidate           # use newest verified local snapshots of both providers
+make consolidate-publish   # publish most recent verified unified snapshot
+make consolidate-backup    # consolidate and then publish (no new API/browser requests)
+```
+
+You can run `make consolidate` without re-exporting either service, which saves
+YouTube API quota and avoids reopening Chrome. If the newest source snapshot
+is unverified or corrupt, consolidation fails rather than silently choosing
+an older version. Override the source snapshots explicitly with:
+
+```bash
+.venv/bin/python consolidate_music.py \
+  --deezer-snapshot /path/to/deezer/timestamp \
+  --youtube-snapshot /path/to/youtube/timestamp
+```
+
+The consolidated snapshot contains:
+
+- `songs.json`: one entry per conservatively matched recording, including the
+  preferred title/artist/album, URL and **all source playlist occurrences**.
+- `songs.csv`: the same consolidated entries, with the nested `sources`
+  field encoded as JSON in one CSV cell.
+- `unmatched.json`: an audit of sparse/unavailable entries that **remain
+  present as individual rows in songs.json**; no input music is discarded.
+- `manifest.json`: counts, source snapshot timestamps and hashes, dedup
+  policy version, and file SHA-256 values.
+
+**Matching policy:** normalize case, accents and punctuation, then match both
+song title and artist. A YouTube channel ending in `- Topic` or `VEVO` is
+normalized to the artist name. A leading `Artist - ` in a YouTube video title
+is removed only if it agrees with the channel. Only YouTube suffixes such as
+`(Official Video)` are removed. **Live, remix, remaster, acoustic, featuring,
+and other meaningful recording/version qualifiers are retained.** Unrelated
+YouTube upload channels may not match Deezer entries; those are intentionally
+kept separate rather than risk merging different recordings. This is a
+conservative exact-normalized match, **not** audio fingerprinting or fuzzy AI
+matching.
+
+**Preferred metadata:** when multiple occurrences match, choose the most
+complete **Deezer** entry as the canonical title/artist/album (if present),
+otherwise choose the most complete YouTube entry. Each occurrence keeps its
+provider, playlist ID/title, position, track/video URL and provider-specific
+IDs. Even if the same recording appears in several lists on either platform,
+those memberships remain inspectable.
+
+Consolidated snapshots are stored independently:
+
+| Location | Directory |
+|---|---|
+| Local | `~/backups/youtube-music-extractor/consolidated/<timestamp>/` |
+| GitHub | `data/consolidated/snapshots/<timestamp>/` |
+| Google Drive | `gdrive:youtube-music-extractor/consolidated/snapshots/<timestamp>/` |
+
+As with the original backups, publishing uses immutable copies and commits to
+the **current Git branch**. Source metadata (including the user's listening
+interests and playlist names) may be visible in a public repository.
