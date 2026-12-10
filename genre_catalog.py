@@ -31,7 +31,16 @@ def track_key(artist, title):
 
 
 def read_json(path):
-    return json.loads(Path(path).read_text(encoding="utf-8"))
+    def reject_duplicate_keys(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError(f"Duplicate JSON key {key!r} in {path}")
+            result[key] = value
+        return result
+
+    return json.loads(Path(path).read_text(encoding="utf-8"),
+                      object_pairs_hook=reject_duplicate_keys)
 
 
 def validate_entry(key, entry, taxonomy):
