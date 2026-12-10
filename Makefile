@@ -5,9 +5,9 @@ PY := $(VENV)/bin/python
 PIP := $(VENV)/bin/pip
 ENV_FILE := .env
 
-.PHONY: help venv install install-deezer deezer-login deezer-run deezer-cdp deezer-publish deezer-backup consolidate consolidate-publish consolidate-backup check run publish backup retry-drive test clean clean-all
+.PHONY: help venv install install-deezer deezer-login deezer-run deezer-cdp deezer-publish deezer-backup consolidate consolidate-publish consolidate-backup check run youtube-run youtube-backup publish backup retry-drive test clean clean-all
 help:
-	@echo "make backup (YouTube) | make deezer-backup | make consolidate | make consolidate-backup | make test"
+	@echo "make run (YouTube + Deezer + unified + publish) | make youtube-run | make deezer-cdp | make consolidate | make test"
 install-deezer: venv
 	$(PIP) install playwright
 	$(VENV)/bin/playwright install chromium
@@ -33,11 +33,21 @@ install: venv
 check:
 	@test -f "$(ENV_FILE)" || (echo "Create .env with API_KEY" && exit 1)
 	@grep -q '^API_KEY=' "$(ENV_FILE)" || (echo "Missing API_KEY" && exit 1)
-run: install check
+youtube-run: install check
 	set -a && source $(ENV_FILE) && set +a && $(PY) export_youtube_music.py
 publish: install check
 	set -a && source $(ENV_FILE) && set +a && $(PY) publish_backups.py
-backup: run publish
+youtube-backup: youtube-run publish
+# Run the full pipeline sequentially, regardless of make -j. Fail fast on
+# extraction/validation errors, before any publication is attempted.
+run:
+	$(MAKE) youtube-run
+	$(MAKE) deezer-cdp
+	$(MAKE) consolidate
+	$(MAKE) publish
+	$(MAKE) deezer-publish
+	$(MAKE) consolidate-publish
+backup: run
 retry-drive: install
 	set -a && test -f "$(ENV_FILE)" && source $(ENV_FILE) && set +a && $(PY) publish_backups.py --drive-only
 test: install
