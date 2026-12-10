@@ -16,10 +16,11 @@ deezer-login: install-deezer
 deezer-run: install-deezer
 	$(PY) export_deezer.py
 deezer-cdp: install-deezer
+	$(PY) ensure_deezer_chrome.py
 	$(PY) export_deezer.py --cdp http://127.0.0.1:9222
 deezer-publish: venv
 	set -a; if test -f "$(ENV_FILE)"; then source "$(ENV_FILE)"; fi; set +a; $(PY) publish_backups.py --provider deezer
-deezer-backup: deezer-run deezer-publish
+deezer-backup: deezer-cdp deezer-publish
 venv:
 	@test -d "$(VENV)" || $(PYTHON) -m venv "$(VENV)"
 install: venv
