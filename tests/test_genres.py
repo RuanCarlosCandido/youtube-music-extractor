@@ -81,7 +81,15 @@ class GenreClassificationTests(unittest.TestCase):
             "queen": decision("Rock", "manual", "confirmed"),
         })
         reviews = review_candidates([song("One", "Metallica")], data)
-        self.assertEqual([r["artist_key"] for r in reviews], ["metallica"])
+        self.assertEqual([r["key"] for r in reviews], ["metallica"])
+
+    def test_review_queue_includes_track_exceptions(self):
+        data = maps(tracks={
+            track_key("Band", "Song"): decision("Metal")
+        })
+        reviews = review_candidates([song("Song", "Band")], data)
+        self.assertEqual(reviews[0]["level"], "track")
+        self.assertEqual(reviews[0]["key"], "band::song")
 
     def test_maps_are_validated_and_invalid_confirmed_ai_rejected(self):
         with tempfile.TemporaryDirectory() as directory:
