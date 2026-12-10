@@ -1,9 +1,11 @@
+import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import Mock
 
 from export_deezer import (parse_count, validate_positions, validate_observed_rows, save_snapshot,
-                           selected_playlists, SELECTED_PLAYLIST_IDS)
+                           selected_playlists, SELECTED_PLAYLIST_IDS, read_playlist_metadata)
 from publish_backups import validate_snapshot
 
 
@@ -22,6 +24,37 @@ class DeezerExtractionTests(unittest.TestCase):
         del rows[125]
         with self.assertRaisesRegex(ValueError, "Missing Deezer row positions"):
             validate_observed_rows(rows, "metal")
+
+    def test_masthead_metadata_forro_and_metal(self):
+        for title, count_label, expected in [
+            ("Forró", "19 faixas", 19),
+            ("Metal/Rock", "1.590 faixas", 1590),
+        ]:
+            with self.subTest(title=title):
+                page = Mock()
+                masthead = page.locator.return_value
+                masthead.locator.return_value.first.inner_text.return_value = title
+                masthead.locator.return_value.all_inner_texts.return_value = [
+                    count_label, "1 h 06 minutos", "Atualizado: 6 dias atrás"
+                ]
+                self.assertEqual(read_playlist_metadata(page, "15470517361"), (title, expected))
+                page.locator.assert_called_once_with('[data-testid="masthead"]')
+                masthead.wait_for.assert_called_once_with(state="visible", timeout=30000)
+
+    def test_missing_masthead_count_fails_closed(self):
+        page = Mock()
+        masthead = page.locator.return_value
+        masthead.locator.return_value.first.inner_text.return_value = "Forró"
+        masthead.locator.return_value.all_inner_texts.return_value = [
+            "1 h 06 minutos"
+        ]
+        with self.assertRaisesRegex(ValueError, "Invalid Deezer playlist metadata"):
+            read_playlist_metadata(page, "15470517361")
+
+    def test_missing_leading_index_fails(self):
+        rows = {i: {"music_title": f"Track {i}"} for i in range(2, 21)}
+        with self.assertRaisesRegex(ValueError, "Invalid ARIA row positions"):
+            validate_positions(rows, 19, "forro")
 
     def test_portuguese_counts(self):
         self.assertEqual(parse_count("509 temas - fã 1"), 509)
@@ -44,13 +77,16 @@ class DeezerExtractionTests(unittest.TestCase):
     def test_deezer_snapshot_compatible_with_publisher(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            playlists = [{"id": "12", "title": "Metal", "url": "https://www.deezer.com/pt/playlist/12", "expected_count": 1}]
+            playlists = [{"id": "12", "title": "Metal", "url": "https://www.deezer.com/pt/playlist/12", "expected_count": 1, "count_verified": True}]
             rows = [{"playlist_id": "12", "playlist_title": "Metal", "position": 0,
                      "music_title": "Song", "artist": "Artist", "album": "Album", "track_url": ""}]
             snapshot = save_snapshot(rows, playlists, root)
+            self.assertEqual(validate_snapshot(snapshot), snapshot.resolve())
+            self.assertEqual(json.loads((snapshot / "manifest.json").read_text())["status"], "complete")
+            playlists[0]["count_verified"] = False
+            unverified = save_snapshot(rows, playlists, root)
             with self.assertRaisesRegex(ValueError, "not complete"):
-                validate_snapshot(snapshot)
-            self.assertEqual(__import__("json").loads((snapshot / "manifest.json").read_text())["status"], "unverified")
+                validate_snapshot(unverified)
 
 
 if __name__ == "__main__":
