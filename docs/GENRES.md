@@ -3,26 +3,26 @@
 ## Design
 
 Genre inference is **NOT** part of the backup's AI execution. The project
-never calls an LLM or a music metadata API. Regular \`make run\` extracts,
+never calls an LLM or a music metadata API. Regular `make run` extracts,
 deduplicates, applies previously saved maps, and publishes the result.
-Unknown artists are left as \`genres: []\` / \`genre_status: unknown\`
+Unknown artists are left as `genres: []` / `genre_status: unknown`
 and **never block backups**.
 
 The maps are committed, reviewed, and versioned:
 
-- \`metadata/genre_taxonomy.json\`: fixed broad, allowed genre list.
-- \`metadata/artist_genres.json\`: artist defaults by **normalized artist name**.
-- \`metadata/track_genres.json\`: optional exceptions by
+- `metadata/genre_taxonomy.json`: fixed broad, allowed genre list.
+- `metadata/artist_genres.json`: artist defaults by **normalized artist name**.
+- `metadata/track_genres.json`: optional exceptions by
   **normalized artist::normalized song title**.
 
 No inference is made from playlist names. All playlist membership is still
-present inside the consolidated entry's \`sources\`. Artist names are normalized
-with case-folding, accent stripping, punctuation removal, \`&\` → \`and\` and
+present inside the consolidated entry's `sources`. Artist names are normalized
+with case-folding, accent stripping, punctuation removal, `&` → `and` and
 whitespace normalization; the rules match the consolidated catalogue.
 
 Example *artist* mapping (the repository starts with empty maps):
 
-\`\`\`json
+```json
 {
   "schema_version": 1,
   "artists": {
@@ -34,11 +34,11 @@ Example *artist* mapping (the repository starts with empty maps):
     }
   }
 }
-\`\`\`
+```
 
 Example *track* override, for an actual exception:
 
-\`\`\`json
+```json
 {
   "schema_version": 1,
   "tracks": {
@@ -50,40 +50,40 @@ Example *track* override, for an actual exception:
     }
   }
 }
-\`\`\`
+```
 
 Classification precedence: exact track override > artist default > unknown.
-\`source: ai\` may only have \`status: inferred\`. A second AI review can set
-\`reviewed_by: second_ai\` after a genuine review, but **must leave status as
+`source: ai` may only have `status: inferred`. A second AI review can set
+`reviewed_by: second_ai` after a genuine review, but **must leave status as
 inferred**. Only explicit human-approved entries may set
-\`source: manual\`, \`status: confirmed\`. No generated job may silently replace
+`source: manual`, `status: confirmed`. No generated job may silently replace
 an existing artist/track mapping, particularly a manually confirmed entry.
 
 Missing album/artist/title, colliding artist identities, featured artists,
 cross-genre tracks and uncertain classifications require special care.
 Do **not** invent confidence percentages or claim all songs are definitively
 classified. Broad labels are meant for filtering, not rigorous musicology.
-If unsure, leave artist absent from the maps: \`unknown\` is honest.
+If unsure, leave artist absent from the maps: `unknown` is honest.
 
 ## Initial setup: classify once with Codex
 
-\`\`\`bash
+```bash
 git pull --ff-only
 make test
 make consolidate       # rebuild local consolidated snapshot with current mappings
 make genres-pending    # writes offline pending artist queue
-\`\`\`
+```
 
 The queue is generated at:
-\`~/backups/youtube-music-extractor/genre-reports/pending-<snapshot>.json\`
+`~/backups/youtube-music-extractor/genre-reports/pending-<snapshot>.json`
 
 It contains artist keys, display names, examples of songs, count of associated
 songs, allowed genres, classification coverage and source snapshot timestamp.
 All artists are included by default; for a manageable batch run:
 
-\`\`\`bash
+```bash
 .venv/bin/python genres.py pending --limit 100
-\`\`\`
+```
 
 In Codex from this repository, use this **suggested request**:
 
@@ -100,7 +100,7 @@ In Codex from this repository, use this **suggested request**:
 > Show the count of new entries, artists still unknown, and git diff.
 > Do not call paid external music APIs, publish snapshots or push to GitHub.
 
-Inspect the diff. Commit accepted maps yourself. \`make genres-validate\`
+Inspect the diff. Commit accepted maps yourself. `make genres-validate`
 rejects invalid taxonomy values, malformed keys, and AI entries falsely
 marked confirmed.
 
@@ -108,12 +108,12 @@ marked confirmed.
 
 Once an AI has proposed mappings, run:
 
-\`\`\`bash
+```bash
 make genres-review
-\`\`\`
+```
 
 The review queue is written to:
-\`~/backups/youtube-music-extractor/genre-reports/review-<snapshot>.json\`
+`~/backups/youtube-music-extractor/genre-reports/review-<snapshot>.json`
 
 Give that queue **and both mapping JSON files** to a *different* AI. Suggested
 request:
@@ -135,31 +135,31 @@ not permitted to mark entries as human-confirmed.
 
 ## New music and regular backup
 
-\`\`\`bash
+```bash
 make run            # unchanged: YouTube + Deezer + consolidation + publishing
 make genres-pending # inspect only newly encountered artists
-\`\`\`
+```
 
 If you classify additional artists, do **not** rerun external extractors just
 to apply the map:
 
-\`\`\`bash
+```bash
 make genres-validate
 make test
 make consolidate
 make consolidate-publish
-\`\`\`
+```
 
 The new consolidated snapshot retains source provenance and records SHA-256
 hashes of the three genre mapping files. Each row exports:
 
-- \`genres\`: list in JSON; pipe-separated list in CSV (e.g. \`Rock|Metal\`).
-- \`genre_status\`: \`inferred\`, \`confirmed\`, or \`unknown\`.
-- \`genre_source\`: \`ai\`, \`manual\`, or null.
-- \`genre_level\`: \`artist\`, \`track\`, or null.
-- \`genre_reviewed_by\`: \`second_ai\`, \`manual\`, or null.
+- `genres`: list in JSON; pipe-separated list in CSV (e.g. `Rock|Metal`).
+- `genre_status`: `inferred`, `confirmed`, or `unknown`.
+- `genre_source`: `ai`, `manual`, or null.
+- `genre_level`: `artist`, `track`, or null.
+- `genre_reviewed_by`: `second_ai`, `manual`, or null.
 
-\`manifest.json\` records total, inferred, confirmed and unknown coverage.
+`manifest.json` records total, inferred, confirmed and unknown coverage.
 Unmapped entries remain in the consolidated output. Source snapshots do not
 change. Never edit an immutable published snapshot in place: create a new
 consolidation after editing the maps.
