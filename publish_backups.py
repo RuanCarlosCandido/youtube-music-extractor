@@ -53,7 +53,8 @@ def validate_snapshot(snapshot):
     manifest = json.loads(manifest_file.read_text(encoding="utf-8"))
     if manifest.get("status") != "complete":
         raise ValueError("Snapshot is not complete")
-    for name in ("songs.json", "songs.csv"):
+    files = ("songs.json", "songs.csv", "unmatched.json") if manifest.get("source") == "consolidated" else ("songs.json", "songs.csv")
+    for name in files:
         expected = manifest.get("sha256", {}).get(name)
         actual = hashlib.sha256((snapshot / name).read_bytes()).hexdigest()
         if not expected or expected != actual:
@@ -88,13 +89,18 @@ def publish_github(snapshot, provider="youtube"):
     # Operate only from the checked-out repository; no tokens stored by this script.
     top = subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()
     repo = Path(top).resolve()
-    target = repo / (GITHUB_DATA_ROOT if provider == "youtube" else Path("data/deezer/snapshots")) / snapshot.name
+    namespace = {"youtube": GITHUB_DATA_ROOT,
+                 "deezer": Path("data/deezer/snapshots"),
+                 "consolidated": Path("data/consolidated/snapshots")}[provider]
+    target = repo / namespace / snapshot.name
+    expected = {"songs.json", "songs.csv", "manifest.json"}
+    if provider == "consolidated":
+        expected.add("unmatched.json")
     if target.exists():
         # Recover from a previous failed git add/commit attempt.
         if not target.is_dir() or target.is_symlink():
             raise ValueError(f"Invalid existing backup directory: {target}")
         actual = {entry.name for entry in target.iterdir()}
-        expected = {"songs.json", "songs.csv", "manifest.json"}
         if actual != expected:
             raise ValueError(f"Unexpected files in existing backup: {target}")
         for name in expected:
@@ -109,7 +115,7 @@ def publish_github(snapshot, provider="youtube"):
     # Force only the 3 validated snapshot files, never force-add entire directories
     # or other ignored data. Supports restrictive global gitignore settings.
     subprocess.run(["git", "-C", str(repo), "add", "-f", "--",
-                    *(f"{relative}/{name}" for name in ("songs.json", "songs.csv", "manifest.json"))],
+                    *(f"{relative}/{name}" for name in sorted(expected))],
                    check=True)
     # Commit exclusively the backup directory, never unrelated changes or .env.
     staged = subprocess.run(["git", "-C", str(repo), "diff", "--cached", "--quiet", "--", relative])
@@ -133,15 +139,20 @@ def main(argv=None):
                         help="Retry only Google Drive, without creating a snapshot or pushing GitHub")
     parser.add_argument("--snapshot", type=Path,
                         help="Specific local timestamp directory; defaults to newest")
-    parser.add_argument("--provider", choices=("youtube", "deezer"), default="youtube",
+    parser.add_argument("--provider", choices=("youtube", "deezer", "consolidated"), default="youtube",
                         help="Source of snapshot and destination namespace")
     args = parser.parse_args(argv)
     logger, logfile = setup_logger()
     logger.info("Publication started; drive_only=%s", args.drive_only)
     print(f"Publication log: {logfile}")
     try:
-        root = LOCAL_ROOT if args.provider == "youtube" else Path(os.getenv(
-            "DEEZER_SNAPSHOT_DIR", str(Path.home() / "backups/youtube-music-extractor/deezer")))
+        root = {
+            "youtube": LOCAL_ROOT,
+            "deezer": Path(os.getenv(
+                "DEEZER_SNAPSHOT_DIR", str(Path.home() / "backups/youtube-music-extractor/deezer"))),
+            "consolidated": Path(os.getenv(
+                "CONSOLIDATED_SNAPSHOT_DIR", str(Path.home() / "backups/youtube-music-extractor/consolidated"))),
+        }[args.provider]
         snapshot = validate_snapshot(args.snapshot) if args.snapshot else latest_snapshot(root)
     except (OSError, ValueError, KeyError, json.JSONDecodeError) as error:
         logger.error("Local snapshot validation failed: %s", safe_error(error))
@@ -154,7 +165,8 @@ def main(argv=None):
     if remote:
         try:
             # Keep rclone output out of public console/logs; it can contain OAuth details.
-            publish_drive(snapshot, remote if args.provider == "youtube" else remote.rstrip("/") + "/deezer")
+            destination = remote if args.provider == "youtube" else remote.rstrip("/") + "/" + args.provider
+            publish_drive(snapshot, destination)
             drive_status = "SUCCESS"
             logger.info("Drive SUCCESS: snapshot %s", snapshot.name)
         except (OSError, subprocess.CalledProcessError, ValueError) as error:
