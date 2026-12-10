@@ -143,20 +143,31 @@ def pending_artists(songs, maps, limit_samples=5):
         if key in maps["artists"] or track_key(artist, title) in maps["tracks"]:
             continue
         entry = pending.setdefault(key, {"artist": artist, "artist_key": key,
-                                         "songs": [], "song_count": 0})
+                                         "songs": [], "albums": [], "song_count": 0})
         entry["song_count"] += 1
         if len(entry["songs"]) < limit_samples and title not in entry["songs"]:
             entry["songs"].append(title)
+        album = song.get("album")
+        if album and len(entry["albums"]) < limit_samples and album not in entry["albums"]:
+            entry["albums"].append(album)
     return sorted(pending.values(), key=lambda p: (-p["song_count"], p["artist_key"]))
 
 
 def review_candidates(songs, maps):
     """Review inferred decisions not yet audited by a second AI, both levels."""
     counts = Counter(normalize(s.get("artist")) for s in songs)
+    examples = {}
+    for song in songs:
+        key = normalize(song.get("artist"))
+        examples.setdefault(key, [])
+        title = song.get("music_title")
+        if title and title not in examples[key] and len(examples[key]) < 5:
+            examples[key].append(title)
     items = [{"level": "artist", "key": key, "genres": value["genres"],
               "status": value["status"], "source": value["source"],
               "reviewed_by": value.get("reviewed_by"),
-              "song_count": counts.get(key, 0)}
+              "song_count": counts.get(key, 0),
+              "example_songs": examples.get(key, [])}
              for key, value in sorted(maps["artists"].items())
              if value["status"] == "inferred" and not value.get("reviewed_by")]
     items += [{"level": "track", "key": key, "genres": value["genres"],
