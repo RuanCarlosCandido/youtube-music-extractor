@@ -47,7 +47,7 @@ def run(argv=None):
         field = "artists_to_classify"
     else:
         entries = review_candidates(annotated, maps)
-        field = "artists_to_review"
+        field = "decisions_to_review"
 
     total_entries = len(entries)
     if args.limit < 0:
@@ -61,8 +61,8 @@ def run(argv=None):
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "coverage": stats,
         "allowed_genres": maps["taxonomy"],
-        "total_artists": total_entries,
-        "included_artists": len(entries),
+        "total_decisions" if args.action == "review" else "total_artists": total_entries,
+        "included_decisions" if args.action == "review" else "included_artists": len(entries),
         "notes": ("Do not use this report as a classification source. "
                   "Write genre decisions to metadata/*.json and validate the maps."),
         field: entries,
@@ -75,7 +75,7 @@ def run(argv=None):
     print(f"Genre coverage: {stats['classified']}/{stats['total']} classified "
           f"({stats['inferred']} inferred; {stats['confirmed']} confirmed; "
           f"{stats['unknown']} unknown)")
-    print(f"{args.action.title()} queue: {total_entries} artists; "
+    print(f"{args.action.title()} queue: {total_entries} entries; "
           f"report: {output}")
     return 0
 
