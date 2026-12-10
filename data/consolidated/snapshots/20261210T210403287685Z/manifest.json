@@ -1,0 +1,278 @@
+{
+  "source": "consolidated",
+  "status": "complete",
+  "created_at_utc": "2026-12-10T21:04:03.396066+00:00",
+  "playlist_count": 32,
+  "playlists": [
+    {
+      "provider": "deezer",
+      "id": "11994288381",
+      "url": "https://www.deezer.com/pt/playlist/11994288381",
+      "title": "Metal/Rock",
+      "expected_count": 1590,
+      "count_verified": true,
+      "observed_count": 1590
+    },
+    {
+      "provider": "deezer",
+      "id": "12336025671",
+      "url": "https://www.deezer.com/pt/playlist/12336025671",
+      "title": "Funk",
+      "expected_count": 93,
+      "count_verified": true,
+      "observed_count": 93
+    },
+    {
+      "provider": "deezer",
+      "id": "14051941961",
+      "url": "https://www.deezer.com/pt/playlist/14051941961",
+      "title": "Spanish",
+      "expected_count": 206,
+      "count_verified": true,
+      "observed_count": 206
+    },
+    {
+      "provider": "deezer",
+      "id": "13059601643",
+      "url": "https://www.deezer.com/pt/playlist/13059601643",
+      "title": "porressa",
+      "expected_count": 18,
+      "count_verified": true,
+      "observed_count": 18
+    },
+    {
+      "provider": "deezer",
+      "id": "15470517361",
+      "url": "https://www.deezer.com/pt/playlist/15470517361",
+      "title": "Forró",
+      "expected_count": 19,
+      "count_verified": true,
+      "observed_count": 19
+    },
+    {
+      "provider": "deezer",
+      "id": "11994289941",
+      "url": "https://www.deezer.com/pt/playlist/11994289941",
+      "title": "Eletro",
+      "expected_count": 54,
+      "count_verified": true,
+      "observed_count": 54
+    },
+    {
+      "provider": "deezer",
+      "id": "12183844171",
+      "url": "https://www.deezer.com/pt/playlist/12183844171",
+      "title": "Rock",
+      "expected_count": 603,
+      "count_verified": true,
+      "observed_count": 603
+    },
+    {
+      "provider": "deezer",
+      "id": "12185463571",
+      "url": "https://www.deezer.com/pt/playlist/12185463571",
+      "title": "Pop",
+      "expected_count": 152,
+      "count_verified": true,
+      "observed_count": 152
+    },
+    {
+      "provider": "deezer",
+      "id": "15550023483",
+      "url": "https://www.deezer.com/pt/playlist/15550023483",
+      "title": "Gospel",
+      "expected_count": 1,
+      "count_verified": true,
+      "observed_count": 1
+    },
+    {
+      "provider": "deezer",
+      "id": "13580706381",
+      "url": "https://www.deezer.com/pt/playlist/13580706381",
+      "title": "Alternative",
+      "expected_count": 28,
+      "count_verified": true,
+      "observed_count": 28
+    },
+    {
+      "provider": "deezer",
+      "id": "15101089843",
+      "url": "https://www.deezer.com/pt/playlist/15101089843",
+      "title": "Lo-fi",
+      "expected_count": 4,
+      "count_verified": true,
+      "observed_count": 4
+    },
+    {
+      "provider": "deezer",
+      "id": "12100872491",
+      "url": "https://www.deezer.com/pt/playlist/12100872491",
+      "title": "Pagode",
+      "expected_count": 2,
+      "count_verified": true,
+      "observed_count": 2
+    },
+    {
+      "provider": "deezer",
+      "id": "12189664351",
+      "url": "https://www.deezer.com/pt/playlist/12189664351",
+      "title": "Radio",
+      "expected_count": 2,
+      "count_verified": true,
+      "observed_count": 2
+    },
+    {
+      "provider": "deezer",
+      "id": "12221154911",
+      "url": "https://www.deezer.com/pt/playlist/12221154911",
+      "title": "reggae",
+      "expected_count": 3,
+      "count_verified": true,
+      "observed_count": 3
+    },
+    {
+      "provider": "deezer",
+      "id": "14168343601",
+      "url": "https://www.deezer.com/pt/playlist/14168343601",
+      "title": "Samba",
+      "expected_count": 1,
+      "count_verified": true,
+      "observed_count": 1
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPPuikYoTMhaMvxN4rhc3gwS",
+      "title": "Basicsss",
+      "expected_count": 185
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPMs9CV5MtdaIctW4rrryZId",
+      "title": "Others",
+      "expected_count": 9
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPO5h6MduVZCzGryzHfhVVBC",
+      "title": "Pagode/Samba",
+      "expected_count": 48
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPPjfPhD8tNAPoBRsM3Yqrcv",
+      "title": "Pop",
+      "expected_count": 253
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPO5j3cLg4PrvXzNqNqAtai8",
+      "title": "Alternative2???",
+      "expected_count": 16
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPPwtj2qqdWyyrvMAgxyLI9Y",
+      "title": "Eletro",
+      "expected_count": 92
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPMn-cCek5tayXwL5WfRjPT6",
+      "title": "Rap/Hip-Hop",
+      "expected_count": 5
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPMYvF78GKpD38xgjYa6jq_A",
+      "title": "Forró/MPB",
+      "expected_count": 29
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPOmNeH6DB6LkiAG7x9Lx-X0",
+      "title": "Metal",
+      "expected_count": 243
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPOVVDQ0pzi-xBe_-8Qtl2GK",
+      "title": "Alternative",
+      "expected_count": 64
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPMYuuDvOnZcuIuEnrn_DGZG",
+      "title": "Árabe",
+      "expected_count": 2
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPOIOcJl24o8kC04U7RBgk0t",
+      "title": "Arab",
+      "expected_count": 3
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPP6MIKDoc6lk_kX58Mcg-KH",
+      "title": "Samba",
+      "expected_count": 3
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPOEDGBk3bV4ZtVosFD-sQZw",
+      "title": "pop rock",
+      "expected_count": 178
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPPPR-kmFaoXOEuGvsvnokKS",
+      "title": "Gospel",
+      "expected_count": 8
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPM-T2uWxFYKjWPV3TUbE2UX",
+      "title": "Zzz",
+      "expected_count": 11
+    },
+    {
+      "provider": "youtube",
+      "id": "PLrKAOHX96yPPH6nXcU9dT7Bklt6ZqtCsX",
+      "title": "Religious",
+      "expected_count": 2
+    }
+  ],
+  "item_count": 2895,
+  "input_occurrences": 3927,
+  "matched_occurrences": 3902,
+  "unmatched_occurrences": 25,
+  "removed_duplicates": 1032,
+  "matching_policy": "normalized_title_and_artist_conservative_v1",
+  "genre_coverage": {
+    "total": 2895,
+    "classified": 2624,
+    "unknown": 271,
+    "inferred": 2624,
+    "confirmed": 0
+  },
+  "genre_mapping_sha256": {
+    "artist_genres.json": "2c66e229cbf70595dd9ac97610b2d0e15bbee0f934f1619304a5a70e21fc9c3e",
+    "track_genres.json": "525a499471d7f901f711a746462fdfde9f35dc40faddd95dc51aa668d96f22ba",
+    "genre_taxonomy.json": "4f73e0864bafe710439c5bdcd6d828d8d5b39ce43d47afd313fcda681d8402bc"
+  },
+  "input_snapshots": {
+    "deezer": {
+      "timestamp": "20261210T194143862832Z",
+      "sha256": "75928ae04d487e6ec67f776b25a123959739c9cbb739fd4238d73a0b9db2567f"
+    },
+    "youtube": {
+      "timestamp": "20261210T194551789870Z",
+      "sha256": "3e50512da5d865eacf0f0cfb7eceae3836f412020acc394df63a7b40a1512548"
+    }
+  },
+  "sha256": {
+    "songs.json": "b64884e46eea12fb7be9825e7d6e47c0c60cca31b824a45c5b2f828fc8bac781",
+    "songs.csv": "5a9e2d875d9e41b2dfeafce857869958a7355853130966472b873e4686842785",
+    "unmatched.json": "a9e42dd2b239b42fda8af5a8fe4d597585599285d2dc1915c9e71d3a1fd1c00e"
+  }
+}
