@@ -9,31 +9,25 @@ import hashlib
 import json
 import os
 import re
-import unicodedata
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
 from publish_backups import latest_snapshot, validate_snapshot
+from genre_catalog import load_maps, enrich_songs, coverage, normalize
 
 YOUTUBE_ROOT = Path(os.getenv("SNAPSHOT_DIR", "/home/ruan/backups/youtube-music-extractor"))
 DEEZER_ROOT = Path(os.getenv("DEEZER_SNAPSHOT_DIR", str(Path.home() / "backups/youtube-music-extractor/deezer")))
 OUTPUT_ROOT = Path(os.getenv("CONSOLIDATED_SNAPSHOT_DIR", str(Path.home() / "backups/youtube-music-extractor/consolidated")))
-FIELDS = ("music_title", "artist", "album", "primary_provider", "primary_url",
-          "occurrence_count", "providers", "playlist_count", "sources")
+FIELDS = ("music_title", "artist", "album", "genres", "genre_status",
+          "genre_source", "genre_level", "genre_reviewed_by", "primary_provider",
+          "primary_url", "occurrence_count", "providers", "playlist_count", "sources")
 VIDEO_SUFFIX = re.compile(
     r"\s*(?:\(|\[)(?:official\s+)?(?:music\s+)?video(?:\s+clip)?(?:\)|\])\s*$",
     re.I
 )
 TOPIC_SUFFIX = re.compile(r"\s*-\s*topic\s*$", re.I)
 VEVO_SUFFIX = re.compile(r"vevo$", re.I)
-
-
-def normalize(value):
-    value = unicodedata.normalize("NFKD", str(value or ""))
-    value = "".join(c for c in value if not unicodedata.combining(c))
-    value = value.casefold().replace("&", " and ")
-    return " ".join(re.findall(r"[a-z0-9]+", value))
 
 
 def youtube_artist(value):
@@ -145,7 +139,11 @@ def consolidate(deezer_rows, youtube_rows):
     return songs, unmatched
 
 
-def save_catalogue(root, songs, unmatched, sources):
+def save_catalogue(root, songs, unmatched, sources, genre_maps=None):
+    # Genre inference is a local, deterministic map lookup; never calls an AI.
+    maps = genre_maps if genre_maps is not None else load_maps()
+    songs = enrich_songs(songs, maps)
+    genre_stats = coverage(songs)
     root.mkdir(parents=True, exist_ok=True)
     name = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
     target = root / name
@@ -158,7 +156,8 @@ def save_catalogue(root, songs, unmatched, sources):
             writer = csv.DictWriter(stream, fieldnames=FIELDS)
             writer.writeheader()
             for song in songs:
-                writer.writerow({**song, "providers": ",".join(song["providers"]),
+                writer.writerow({**song, "genres": "|".join(song["genres"]),
+                                 "providers": ",".join(song["providers"]),
                                  "sources": json.dumps(song["sources"], ensure_ascii=False)})
         (target / "unmatched.json").write_text(
             json.dumps(unmatched, ensure_ascii=False, indent=2), encoding="utf-8"
@@ -177,6 +176,8 @@ def save_catalogue(root, songs, unmatched, sources):
             "unmatched_occurrences": len(unmatched),
             "removed_duplicates": sum(x["occurrence_count"] - 1 for x in songs),
             "matching_policy": "normalized_title_and_artist_conservative_v1",
+            "genre_coverage": genre_stats,
+            "genre_mapping_sha256": maps["sha256"],
             "input_snapshots": {provider: {
                 "timestamp": source["timestamp"], "sha256": source["sha256"]
             } for provider, source in sources.items()},
