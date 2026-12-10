@@ -178,8 +178,7 @@ def save_catalogue(root, songs, unmatched, sources):
             "removed_duplicates": sum(x["occurrence_count"] - 1 for x in songs),
             "matching_policy": "normalized_title_and_artist_conservative_v1",
             "input_snapshots": {provider: {
-                "timestamp": source["timestamp"], "sha256": source["sha256"],
-                "path": source["path"]
+                "timestamp": source["timestamp"], "sha256": source["sha256"]
             } for provider, source in sources.items()},
             "sha256": {
                 file: hashlib.sha256((target / file).read_bytes()).hexdigest()
