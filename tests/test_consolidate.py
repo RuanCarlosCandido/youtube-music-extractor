@@ -50,6 +50,15 @@ class CatalogueTests(unittest.TestCase):
                          {("deezer", "d1"), ("deezer", "d2"), ("deezer", "d3"),
                           ("youtube", "y1"), ("youtube", "y2")})
 
+    def test_more_complete_youtube_wins_over_sparse_deezer(self):
+        d = deezer("Song", "Band", "", "d1")
+        d["track_url"] = ""
+        y = youtube("Song (Official Video)", "Band", "y1")
+        songs, _ = consolidate([d], [y])
+        self.assertEqual(len(songs), 1)
+        self.assertEqual(songs[0]["primary_provider"], "youtube")
+        self.assertEqual(songs[0]["occurrence_count"], 2)
+
     def test_live_remix_and_remaster_versions_do_not_merge(self):
         rows = [deezer("Song", "Artist", "Album"),
                 deezer("Song (Live)", "Artist", "Live Album"),
