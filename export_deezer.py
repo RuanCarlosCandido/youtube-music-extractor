@@ -56,9 +56,10 @@ def validate_positions(indexed, expected, playlist_id):
     if not expected:
         return []
     indices = sorted(indexed)
-    # ARIA indices may start at 1 or include one header row. Require no gaps.
-    if indices != list(range(indices[0], indices[0] + expected)):
-        raise ValueError(f"Non-contiguous ARIA row indices for playlist {playlist_id}")
+    # Deezer rows are 1-based: reject missing first and last tracks too.
+    if indices != list(range(1, expected + 1)):
+        raise ValueError(f"Invalid ARIA row positions for playlist {playlist_id}: "
+                         f"expected 1..{expected}, got {indices[0]}..{indices[-1]}")
     return [indexed[i] for i in indices]
 
 
@@ -184,14 +185,19 @@ def selected_playlists():
 
 
 def read_playlist_metadata(page, playlist_id):
-    """Read a title if present; never block on unproven header-count selectors."""
-    page.locator(ROW).first.wait_for(timeout=30000)
-    title = page.evaluate("""() => {
-      const node = document.querySelector('#naboo_playlist_title') ||
-                   document.querySelector('h1');
-      return (node?.textContent || '').trim();
-    }""")
-    return title or f"Playlist {playlist_id}", None
+    """Read title and authoritative count from the playlist masthead."""
+    masthead = page.locator('[data-testid="masthead"]')
+    masthead.wait_for(state="visible", timeout=30000)
+    title = masthead.locator("h2").first.inner_text().strip()
+    labels = masthead.locator("li p").all_inner_texts()
+    counts = [count for count in (parse_count(label) for label in labels)
+              if count is not None]
+    if not title or len(counts) != 1:
+        raise ValueError(
+            f"Invalid Deezer playlist metadata {playlist_id}: "
+            f"title={bool(title)}, matched_counts={len(counts)}"
+        )
+    return title, counts[0]
 
 
 def validate_observed_rows(indexed, playlist_id):
@@ -210,13 +216,13 @@ def extract_playlist(page, playlist):
     title, expected = read_playlist_metadata(page, playlist["id"])
     playlist["title"] = title
     playlist["expected_count"] = expected
-    playlist["count_verified"] = False
+    playlist["count_verified"] = True
     indexed = collect_scrolling(page, ROW, ROW_EXTRACTOR, expected=expected)
     indexed = {i: value for i, value in indexed.items()
                if value["music_title"] and value["artist"]}
-    ordered = validate_observed_rows(indexed, playlist["id"])
+    ordered = validate_positions(indexed, expected, playlist["id"])
     playlist["observed_count"] = len(ordered)
-    print(f"WARNING {title}: {len(ordered)} contiguous tracks; total not independently verified")
+    print(f"Validated {title}: {len(ordered)}/{expected} tracks")
     return [{"playlist_id": playlist["id"], "playlist_title": playlist["title"],
              "position": position, "music_title": item["music_title"],
              "artist": item["artist"], "album": item["album"],
@@ -299,10 +305,10 @@ def main():
                 extracted = extract_playlist(page, playlist)
                 rows.extend(extracted)
                 print(f"Collected {playlist['title']}: {len(extracted)} tracks (unverified total)")
-            # Do not publish partial results: all discovered playlists validated.
+            # Do not write a successful snapshot until all 15 playlists validate.
             target = save_snapshot(rows, playlists, ROOT)
             print(f"Deezer local export: {target} ({len(playlists)} playlists, {len(rows)} tracks)")
-            print("WARNING: playlist totals are unverified; publication is intentionally blocked.")
+            print("All playlist counts verified against Deezer mastheads; snapshot may be published.")
         finally:
             if args.cdp:
                 page.close()
