@@ -173,7 +173,7 @@ def save_catalogue(root, songs, unmatched, sources):
             ],
             "item_count": len(songs),
             "input_occurrences": sum(source["item_count"] for source in sources.values()),
-            "matched_occurrences": sum(x["occurrence_count"] for x in songs),
+            "matched_occurrences": sum(x["occurrence_count"] for x in songs) - len(unmatched),
             "unmatched_occurrences": len(unmatched),
             "removed_duplicates": sum(x["occurrence_count"] - 1 for x in songs),
             "matching_policy": "normalized_title_and_artist_conservative_v1",
@@ -204,7 +204,7 @@ def load_source(provider, explicit=None):
         raise ValueError(f"Wrong provider snapshot: {path}")
     rows = json.loads((path / "songs.json").read_text(encoding="utf-8"))
     return rows, {
-        "timestamp": path.name, "path": str(path),
+        "timestamp": path.name,
         "sha256": manifest["sha256"]["songs.json"],
         "playlist_count": manifest["playlist_count"], "playlists": manifest["playlists"],
         "item_count": manifest["item_count"],
