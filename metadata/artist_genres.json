@@ -1,4 +1,8647 @@
 {
   "schema_version": 1,
-  "artists": {}
+  "artists": {
+    "3 doors down": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "4nonblondes": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "50 cent": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "a ha": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "aaliyah": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "aaronsmith": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "abba": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "abdulrahman mohammed": {
+      "genres": [
+        "Other"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "above and beyond": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ac dc": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "accept": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "acraze": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "adele": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "admiral t": {
+      "genres": [
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "adolescents": {
+      "genres": [
+        "Punk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "aerosmith": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "afterclapp": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "agenor ribeiro": {
+      "genres": [
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "akon": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alanis morissette": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alannah myles": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alcione": {
+      "genres": [
+        "Samba"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alejandro fernandez": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alejandro sanz": {
+      "genres": [
+        "Pop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alex gaudino": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alexandra stan": {
+      "genres": [
+        "Pop",
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alexandre pires": {
+      "genres": [
+        "Pagode"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alfons": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alice cooper": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alice in chains": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "aliceinchains": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alicia keys": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "aliciakeys": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alleh": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "allen lande": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alok": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alphaville": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alter bridge": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alton ellis": {
+      "genres": [
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "aly and fila": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "alyankovic": {
+      "genres": [
+        "Other"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "amelinha": {
+      "genres": [
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "amparanoia": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ana carolina": {
+      "genres": [
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ana tijoux": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "anberlin": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "andre matos": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "andre rieu": {
+      "genres": [
+        "Classical"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "angel lopez": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "angeles toledano": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "angelus apatrida": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "angie stone": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "angra": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "anitta": {
+      "genres": [
+        "Pop",
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "annihilator": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "anthony hamilton": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "anthonyhamilton": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "anthrax": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "antoine clamaran": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "antonio rey": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "apashe": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "arc north": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "architects": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "archspire": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ariis": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "art popular": {
+      "genres": [
+        "Pagode"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "as i lay dying": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ashanti": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "at vance": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "atari teenage riot": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "audioslave": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "avenged sevenfold": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "aventura": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "avioes do forro": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "axel rudi pell": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ayron jones": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "b o b": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "baby bash": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "baby rasta y gringo": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bad bunny": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bad company": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bad gyal": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bad omens": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bad religion": {
+      "genres": [
+        "Punk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "badflower": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bajofondo": {
+      "genres": [
+        "Electronic",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bakermat": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "banda magnificos": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "barao vermelho": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "barely alive": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "baroespisadinha": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "barry white": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "basshunter": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bebe": {
+      "genres": [
+        "Pop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "becky hill": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "beckyhill": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bee gees": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "belinda": {
+      "genres": [
+        "Pop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "belo": {
+      "genres": [
+        "Pagode"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ben e king": {
+      "genres": [
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "benjamin": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bennett": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "benny benassi": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "beth carvalho": {
+      "genres": [
+        "Samba"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "beyonce": {
+      "genres": [
+        "Pop",
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bezerra da silva": {
+      "genres": [
+        "Samba"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bibi babydoll": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "big wreck": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bill medley": {
+      "genres": [
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "billy paul": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "biquini cavadao": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "black label society": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "black pantera": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "black sabbath": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "blackmore s night": {
+      "genres": [
+        "Folk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "blackstreet": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "blazy": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "blitz": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "blood red throne": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "blood sweat and tears": {
+      "genres": [
+        "Rock",
+        "Jazz"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bloodred hourglass": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bloodywood": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "blu cantrell": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "blue oyster cult": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "blur": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bob marley": {
+      "genres": [
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bob rum": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bob sinclar": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bobby caldwell": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bobby womack": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bomba estereo": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bon jovi": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bonjovi": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bonnietyler": {
+      "genres": [
+        "Rock",
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "boywithuke": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "branca di neve": {
+      "genres": [
+        "Samba"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bronski beat": {
+      "genres": [
+        "Pop",
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bruce dickinson": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "brujeria": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "brutus": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "bumblefoot": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "busta rhymes": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "buster shuffle": {
+      "genres": [
+        "Punk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "cafe tacvba": {
+      "genres": [
+        "Rock",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "cain s offering": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "calle 24": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "calvin harris": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "calvinharris": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "camaron de la isla": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "canal brega exclusivo": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "candlemass": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "capital inicial": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "carlos rivera": {
+      "genres": [
+        "Pop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "carousel": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "cartola": {
+      "genres": [
+        "Samba"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "cassia eller": {
+      "genres": [
+        "Rock",
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "cassiano": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "cassie": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "cat dealers": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "cazuza": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "celia cruz": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "chacho": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "chad kroeger": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "chainsmokers": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "chambao": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "chamillionaire": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "charlie brown jr": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "charlie daniels": {
+      "genres": [
+        "Country"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "charlie puth": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "charlotte wessels": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "chayanne": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "cherish": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "chiche nieto": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "chingon": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "chris brown": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "chris stapleton": {
+      "genres": [
+        "Country"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ciara": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "cidade negra": {
+      "genres": [
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "circuito reggae": {
+      "genres": [
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "circus maximus": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "cjnobeat": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "clara nunes": {
+      "genres": [
+        "Samba"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "claudinho and buchecha": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "claustrofobia": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "clean bandit": {
+      "genres": [
+        "Pop",
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "cobra starship": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "coltaine": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "comeback kid": {
+      "genres": [
+        "Punk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "coolio": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "copacabana beat": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "corazon serrano": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "corey taylor": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "corvina dj": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "costa blanca summer beach band": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "cradle of filth": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "cream": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "creed": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "creepy nuts": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "culture club": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "cutting crew": {
+      "genres": [
+        "Rock",
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "cyndi lauper": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dada boladao": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "daddy yankee": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "damian marley": {
+      "genres": [
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dance with the dead": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dancewiththedead": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dani j": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "daniel santos": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "danzig": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dapa deep": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dasetah x": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "david bisbal": {
+      "genres": [
+        "Pop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "david guetta": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "david lee roth": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dayseeker": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "death": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "deep purple": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "deeppurple": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dejloaf": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "demonios da garoa": {
+      "genres": [
+        "Samba"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dennis": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dennis lloyd": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "derek and the dominos": {
+      "genres": [
+        "Rock",
+        "Blues"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "desireless": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "detagaz": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "device": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "devran caglar": {
+      "genres": [
+        "Other"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "diablo swing orchestra": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "diamond head": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "diddy": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "diego el cigala": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dieuf dieul de thies": {
+      "genres": [
+        "Other"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dilsinho": {
+      "genres": [
+        "Pagode"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dimmu borgir": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dio": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dioband": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dire straits": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "disembodied tyrant": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "disturbed": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj 2l da rocinha": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj allan fialho": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "dj avelar": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "dj cyclone": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "dj dart": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj duarte": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "dj dudah": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj gabriel do borel": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj gb da disney": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "dj guuga": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj helinho": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "dj holanda": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj idk": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "dj jardel sc": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj jeeh fdc": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj julia bacellar": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "dj jz": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj lg do sf": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "dj luan gomes": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj lukao": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj lukinha mix": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj maninho": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj marcone 014": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj miller oficial": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj nathan rv": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "dj negresko": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "dj orelha mpc": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj patrick muniz": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "dj pertubado": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "dj smallz 732": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj thiago general": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "dj topo": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj travesura": {
+      "genres": [
+        "Electronic",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj w beatz": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj ws da igrejinha": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dj zigao": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "djavan": {
+      "genres": [
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dokken": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dominguinhos": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "don omar": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "donna summer": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dope": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "double": {
+      "genres": [
+        "Pop",
+        "Jazz"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dr dre": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dragonforce": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dream evil": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dream theater": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dream widow": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dredg": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dropkick murphys": {
+      "genres": [
+        "Punk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "drowningpool": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "drs": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "dua lipa": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "duffy": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "duke dumont": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "duncan laurence": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "duran duran": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dvtty": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "dxrk": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "dyamante dj": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "earthwindandfire": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ed motta": {
+      "genres": [
+        "Soul",
+        "Jazz"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ed sheeran": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "edu falaschi": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ektomorf": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "el combo dominicano": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "el daddy": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "el de las r s": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "el gran combo de puerto rico": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "el jhota": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "el matador": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "el pele": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "elba ramalho": {
+      "genres": [
+        "Forró",
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "electric callboy": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "elf": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "elis regina": {
+      "genres": [
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ellie goulding": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "elsa y elmar": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "elton john": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "elysian": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "emilio santiago": {
+      "genres": [
+        "Soul",
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "eminem": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "engenheiros do hawaii": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "enmity": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "enrique morente": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "enter shikari": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "erdling": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "eric johnson": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "esau ortiz": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "eslabon armado": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "estrella morente": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "eternal silence": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "eternxlkz": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "europe": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "eurythmics": {
+      "genres": [
+        "Pop",
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "evanescence": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "extreme": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "eydie gorme": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "f4st": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "fabi guerra": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "faith no more": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "falamansa": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "fall out boy": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "falling in reverse": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "fangclub": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "farruko": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "fear factory": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "feid": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ferry corsten": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "fisher": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "five finger death punch": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "flavio jose": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "fleshgod apocalypse": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "flo rida": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "foo fighters": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "forbidden": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "fp do trem bala": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "franco de vita": {
+      "genres": [
+        "Pop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "frank sinatra": {
+      "genres": [
+        "Pop",
+        "Jazz"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "frankie j": {
+      "genres": [
+        "Pop",
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "franz ferdinand": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "freak kitchen": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "freddie mercury": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "freestyle": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "frozen crown": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "fuerza regida": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gabry ponte": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ganja white night": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gareth emery": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gary moore": {
+      "genres": [
+        "Rock",
+        "Blues"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "generation x": {
+      "genres": [
+        "Punk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "george thorogood and the destroyers": {
+      "genres": [
+        "Blues"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "georgemichael": {
+      "genres": [
+        "Pop",
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gerry rafferty": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ghost": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ghostyplaya": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "gilberto santa rosa": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "giovanni vazquez": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "gipsy kings": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gloria estefan": {
+      "genres": [
+        "Pop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gloria gaynor": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gnarls barkley": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "godsmack": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gonzy": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "goo goo dolls": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gorepig": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gorgon city": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gorillaz": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gothminister": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gotye": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gp da zl": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "gran combo de colombia": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "green day": {
+      "genres": [
+        "Punk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "greta van fleet": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "greywind": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "grover washington jr": {
+      "genres": [
+        "Soul",
+        "Jazz"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "grupo 5": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "grupo climax": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "grupo extra": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "grupo firme": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "grupo frontera": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "guns n roses": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gunship": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gusttavo lima oficial": {
+      "genres": [
+        "Sertanejo"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "gutalax": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "haken": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "halford": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "hammerfall": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "hangar": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "hangman s chair": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "hans zimmer": {
+      "genres": [
+        "Other"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "harris and ford": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "harry styles": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "heaven and hell": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "hector acosta el torito": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "helloween": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "heretoir": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "herva doce": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "hibria": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "hiromi": {
+      "genres": [
+        "Jazz"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "horisont": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "hypno5e": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "i prevail": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ibrahim ferrer": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ice sealed eyes": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "icon for hire": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "iggy pop": {
+      "genres": [
+        "Rock",
+        "Punk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ile": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "imaginasamba": {
+      "genres": [
+        "Pagode"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "in this moment": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "indila": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "infant annihilator": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ini kamoze": {
+      "genres": [
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "iniko": {
+      "genres": [
+        "Pop",
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ira": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "irene cara": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "iron maiden": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "iza": {
+      "genres": [
+        "Pop",
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "j alvarez": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "j balvin": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ja rule": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jada kingdom": {
+      "genres": [
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jamiroquai": {
+      "genres": [
+        "Soul",
+        "Jazz"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "janet jackson": {
+      "genres": [
+        "Pop",
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jarule": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jasiel nunez": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jason derulo": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "javier limon": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jaxomy": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jayron": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jeff scott soto": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jenny and the mexicats": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jeris johnson": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jess glynne": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jesus mendez": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jethro tull": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jhonny evidence": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jimi hendrix": {
+      "genres": [
+        "Rock",
+        "Blues"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "joao do vale": {
+      "genres": [
+        "Forró",
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "joe": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "joe arroyo": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "joe satriani": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "joel corry": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "joel santos": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "johannes brahms": {
+      "genres": [
+        "Classical"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "john o callaghan": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "johnlegend": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "johnny rivers": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jonathan young": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "joni mitchell": {
+      "genres": [
+        "Folk",
+        "Jazz"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jorge ben jor": {
+      "genres": [
+        "Samba",
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jorge vercillo": {
+      "genres": [
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "jose guardiola": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "journey": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "juan freer": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "juanes": {
+      "genres": [
+        "Rock",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "judas priest": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "julio iglesias": {
+      "genres": [
+        "Pop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "julio jaramillo": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "junior caldera": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "junior h": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "justin timberlake": {
+      "genres": [
+        "Pop",
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kalmah": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kamelot": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kanonenfieber": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kansas": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kany garcia": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "karlos rose": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "karol g": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "katatonia": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "keith wallen": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kenny loggins": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ketama": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kevin o chris": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kevinho": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kewin cosmos": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "keyshia cole": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "khaled": {
+      "genres": [
+        "Other"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kid abelha": {
+      "genres": [
+        "Rock",
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kid rock": {
+      "genres": [
+        "Rock",
+        "Hip-Hop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kiko loureiro": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kim dracula": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "king diamond": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kings of leon": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kiss": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "klaas": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "knocked loose": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ko n": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kreator": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "krokus": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "krunk": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "kungs": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "kyhook": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "kyle edwards": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "l7nnon": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "la 5a estacion": {
+      "genres": [
+        "Pop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "la corredera": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "la factoria": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "la muchacha": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "la santa cecilia": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "la tania": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "la zowi": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "labyrinth": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lacrimosa": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lana del rey": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "larkin poe": {
+      "genres": [
+        "Rock",
+        "Blues"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "las migas": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "laura branigan": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "laurynhill": {
+      "genres": [
+        "Hip-Hop",
+        "Rap",
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lazzo matumbi": {
+      "genres": [
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lc das casinhas": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lc santos": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "leci brandao": {
+      "genres": [
+        "Samba"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "led zeppelin": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "legiao urbana": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lenier": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lenny kravitz": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "leo santana": {
+      "genres": [
+        "Pagode"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "leonardo": {
+      "genres": [
+        "Sertanejo"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "leprous": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "leslie grace": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lexa": {
+      "genres": [
+        "Pop",
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "life of agony": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lighthousefamily": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lil nas x": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lil rob": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lil suzy": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lil uzi vert": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lil wayne": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lila downs": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "limp bizkit": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "linkin park": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lionel richie": {
+      "genres": [
+        "Pop",
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "live": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "living colour": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "livingcolour": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ll cool j": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lobao": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lole y manuel": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lonown": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "lorna shore": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "los autenticos decadentes": {
+      "genres": [
+        "Rock",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "los calis f": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "los chunguitos": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "los cojolites": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "los hermanos": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "los lobos": {
+      "genres": [
+        "Rock",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "los panchos": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "los sufridos": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lou rawls": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lucho barrios": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "luis de perikin": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "luis fonsi": {
+      "genres": [
+        "Pop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "luis miguel": {
+      "genres": [
+        "Pop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "luis r conriquez": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "luisa sonza": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "luiz gonzaga": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "luizgonzaga": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lum x": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "luma": {
+      "genres": [
+        "Gospel"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "lunax": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "luniz": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "luxuria": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "macuiles": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "madonna": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "maestrodon": {
+      "genres": [
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "magic kingdom": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "major lazer": {
+      "genres": [
+        "Electronic",
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "make them suffer": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mamonas assassinas": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mana": {
+      "genres": [
+        "Rock",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "maneskin": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "manitas de plata": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "manowar": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "manu chao": {
+      "genres": [
+        "Reggae",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "manuel turizo": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "marcelo d2": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "maria becerra": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mariachi vargas de tecalitlan": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mariahcarey": {
+      "genres": [
+        "Pop",
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "marilyn manson": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "marisa monte": {
+      "genres": [
+        "Samba",
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "marisamonte": {
+      "genres": [
+        "Samba",
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "marlango": {
+      "genres": [
+        "Jazz"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "marnik": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "martinho da vila": {
+      "genres": [
+        "Samba"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "marvin gaye": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mashonda": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "masked wolf": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "massacration": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "matchbox twenty": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "matheus fernandes": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "max duke": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "maxwell": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc alysson": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc blindado sp": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "mc bob anne": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "mc c4": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "mc ch da z o": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc digu": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "mc flavinho": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "mc guh sr": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "mc guizinho niazi": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "mc gw": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc ingryd": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc jacare": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc jottape": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc k k": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc kevin o chris": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc kevinho": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc kitinho": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "mc lan": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc livinho": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc mn": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc morena": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc niel": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc pe de pano": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc reino": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc roge": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc roger": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc saci": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc teteu": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc vitinho avassalador": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc xenon": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mc yago": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "mcs jhowzinho and kadinho": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "meduza": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "megadeth": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "men at work": {
+      "genres": [
+        "Rock",
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "men i trust": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mercyful fate": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "meryl": {
+      "genres": [
+        "Hip-Hop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "meshuggah": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "messiah": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mestre barrao": {
+      "genres": [
+        "Other"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "metallica": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "metro boomin": {
+      "genres": [
+        "Hip-Hop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "miami sound machine": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "michael jackson": {
+      "genres": [
+        "Pop",
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "michael romeo": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "michael schenker group": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "michael sembello": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "michaeljackson": {
+      "genres": [
+        "Pop",
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "michelle maciel": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "midian lima": {
+      "genres": [
+        "Gospel"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "miguel campello": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "miguel poveda": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mike candys": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mikey dee": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "miki matsubara": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "miki matsubara official stay with me": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mila": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "millencolin": {
+      "genres": [
+        "Punk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "milton nascimento": {
+      "genres": [
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "minnie riperton": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "misfits": {
+      "genres": [
+        "Punk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "missing persons": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "molchat doma": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "monchy and alexandra": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "monsta": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "monster truck": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "moonlght": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "mork gryning": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "morrissey": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mors principium est": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "motley crue": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "motorhead": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mrl": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "mrmister": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "muse": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "myrath": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "myriam hernandez": {
+      "genres": [
+        "Pop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "nani cortes": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "nas": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "natalia lafourcade": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "natanael cano": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "nathalia braga": {
+      "genres": [
+        "Gospel"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "nathan james": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "natiruts": {
+      "genres": [
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "natti natasha": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "navos": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "nazare pereira": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ne obliviscaris": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ne yo": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "nelly": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "nelly furtado": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "nelson goncalves": {
+      "genres": [
+        "Samba"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "nestor": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "niack": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "nickelback": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "nicki minaj": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "nightwish": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "nina simone": {
+      "genres": [
+        "Soul",
+        "Jazz"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "nirvana": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "no doubt": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "no face no case": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "nonpoint": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "noriel vilela": {
+      "genres": [
+        "Samba"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "nosso sentimento": {
+      "genres": [
+        "Pagode"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "o rappa": {
+      "genres": [
+        "Rock",
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "o surto": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "o terco": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "oasis": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "oddko": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "of mice and men": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "officiallyextreme": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "oh the larceny": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ojos de brujo": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "oliver tree": {
+      "genres": [
+        "Rock",
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "opeth": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "oruam": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "os paralamas do sucesso": {
+      "genres": [
+        "Rock",
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "our hollow our home": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "overkill": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ozuna": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ozzy osbourne": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ozzyosbourne": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "p nk": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "p o d": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "pabllo vittar": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "pablo ruiz": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "paco de lucia": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "pantera": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "papa roach": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "parkway drive": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "patriarkh": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "paul dianno": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "paul young": {
+      "genres": [
+        "Pop",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "paulo pires": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "paulo sergio": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "paulyoung": {
+      "genres": [
+        "Pop",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "pearl jam": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "pedro sampaio": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "peelingflesh": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "pepe el trompeta": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "pepe romero": {
+      "genres": [
+        "Classical"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "pericles": {
+      "genres": [
+        "Pagode"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "peso pluma": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "petshopboys parlophone": {
+      "genres": [
+        "Pop",
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ph d": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "phabyo dj": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "philip bailey": {
+      "genres": [
+        "Pop",
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "pitbull": {
+      "genres": [
+        "Hip-Hop",
+        "Rap",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "pitingo": {
+      "genres": [
+        "Soul",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "pitty": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "pl no beat": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "place vendome": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "plebe rude": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "pocah": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "power trip": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "powermad": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "praying mantis": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "primal fear": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "primer 55": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "primeshock": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "prince royce": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "procol harum": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "prophets of rage": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "protest the hero": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "psychonaut": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "puddle of mudd": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "puro sentimiento": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "quantic": {
+      "genres": [
+        "Electronic",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "queen": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "queen official": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "queens of the stone age": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "queensryche": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "queralt lahoz": {
+      "genres": [
+        "Hip-Hop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "r kelly": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "racionais mc s": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "racionais tv": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "radiohead": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rage": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rage against the machine": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "raimundos": {
+      "genres": [
+        "Rock",
+        "Punk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rainbow": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rammstein": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ramones": {
+      "genres": [
+        "Punk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rancapino chico": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rastape": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "raul seixas": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rayo and toby": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "reach": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "red hot chili peppers": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rennan da penha": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "revolution renaissance": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "reyna tropical": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rhapsody of fire": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rick astley": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rick james": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rick rastro": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "ricky martin": {
+      "genres": [
+        "Pop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rihanna": {
+      "genres": [
+        "Pop",
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "riot": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "riot v": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rival sons": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "robertmiles": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "roberto carlos": {
+      "genres": [
+        "Pop",
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "roberto fonseca": {
+      "genres": [
+        "Jazz",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "robin schulz": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "robin thicke": {
+      "genres": [
+        "Pop",
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rockwell": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rodrigo amarante": {
+      "genres": [
+        "MPB",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "romeo santos": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ronnie james dio dio": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rory gallagher": {
+      "genres": [
+        "Rock",
+        "Blues"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rosalia": {
+      "genres": [
+        "Pop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "roupanova": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rousseau": {
+      "genres": [
+        "Classical"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rpm": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rush": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ruxell": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "rvfv": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ryan castro": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sabicas": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sabotage": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sacred reich": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sade": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "saint jhn": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sananda maitreya": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sanchezz dj": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "sanctuary": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sandra sa": {
+      "genres": [
+        "Soul",
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sandradesa": {
+      "genres": [
+        "Soul",
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "santana": {
+      "genres": [
+        "Rock",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "santanna o cantador": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "santiago berrio": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sasha x": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "satan": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "savatage": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "saxon": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "scorpions": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "scott joplin": {
+      "genres": [
+        "Jazz",
+        "Classical"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "sean paul": {
+      "genres": [
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "secreto el famoso biberon": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "seether": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "semisonic": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sepultura": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "serenity": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sergio lopes": {
+      "genres": [
+        "Gospel"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "set it off": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "seu desejo": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "shadow of intent": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "shakira": {
+      "genres": [
+        "Pop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "shaman": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "shaman band official": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "shevchenko e elloco": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sia": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "siamese": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sick legend": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "silk": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "silverchair": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "simon and garfunkel": {
+      "genres": [
+        "Folk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "simone e simaria": {
+      "genres": [
+        "Sertanejo"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "simone mendes": {
+      "genres": [
+        "Sertanejo"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "simone simons": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "simply red": {
+      "genres": [
+        "Pop",
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sir mix a lot": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sisqo": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "skid row": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "skindred": {
+      "genres": [
+        "Metal",
+        "Rock",
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "skrillex": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "slash": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "slaughter to prevail": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "slayer": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "slipknot": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "smash mouth": {
+      "genres": [
+        "Rock",
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "smith kotzen": {
+      "genres": [
+        "Rock",
+        "Blues"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "snap": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "snoop dogg": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "snoopdogg": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "so pra contrariar": {
+      "genres": [
+        "Pagode"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "soda stereo": {
+      "genres": [
+        "Rock",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "soilwork": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "solea morente": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "solence": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sonata arctica": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sonique": {
+      "genres": [
+        "Pop",
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sons of apollo": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "soolking": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sopracontrariar": {
+      "genres": [
+        "Pagode"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "soprano": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sortilege": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "soul for real": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "south arcade": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "soweto": {
+      "genres": [
+        "Pagode"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "spiderbait": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "staind": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "steel panther": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "steve vai": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "stevie wonder": {
+      "genres": [
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "stone temple pilots": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "stratovarius": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "streetlight manifesto": {
+      "genres": [
+        "Punk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "stromae": {
+      "genres": [
+        "Pop",
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sub focus": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "subtronics": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sugar ray": {
+      "genres": [
+        "Rock",
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "sum 41": {
+      "genres": [
+        "Rock",
+        "Punk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "swedish house mafia": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "symphony x": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "synergetic emotion": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "system of a down": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "systemofadown": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "t i": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "t pain": {
+      "genres": [
+        "Pop",
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "tame impala": {
+      "genres": [
+        "Rock",
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "tati zaqui": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "taty pink": {
+      "genres": [
+        "Other"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "tears for fears": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "tearsforfears": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "technical hitch": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "technical hitch official": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "teknova": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "tenacious d": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "testament": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "th cdm": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "thalia": {
+      "genres": [
+        "Pop",
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the beatles": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the black eyed peas": {
+      "genres": [
+        "Hip-Hop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the cranberries": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the darkness": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the distillers": {
+      "genres": [
+        "Punk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the game": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the hellacopters": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the housemartins": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the jazz crusaders": {
+      "genres": [
+        "Jazz"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "the kid laroi": {
+      "genres": [
+        "Pop",
+        "Hip-Hop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the killers": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the lathums": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the night flight orchestra": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the offspring": {
+      "genres": [
+        "Punk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the outfield": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the paco de lucia sextet": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the smiths": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the temptations": {
+      "genres": [
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the verve": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the weather girls": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the weeknd": {
+      "genres": [
+        "Pop",
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the who": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "the winery dogs": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "thecalling": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "theuz zl": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "thin lizzy": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "thinlizzy": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "those damn crows": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "thousand foot krutch": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "three days grace": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "thundercat": {
+      "genres": [
+        "Jazz",
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "tierry": {
+      "genres": [
+        "Sertanejo"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "tiesto": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "tihuana": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "tim maia": {
+      "genres": [
+        "Soul",
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "tim minchin": {
+      "genres": [
+        "Other"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "timbaland": {
+      "genres": [
+        "Hip-Hop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "timmy trumpet": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "titas": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "tom novy": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "tones and i": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "toni braxton": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "tony iommi": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "tool": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "toto": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "toto la momposina": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "travis scott": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "trio los panchos": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "triz": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "tropa do bruxo": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "truckfighters": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "twisted sister": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "two friends": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "tyga": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "u2": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ufo": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ultra vomit": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ultraje a rigor": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ultrajearigor1": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ummet ozcan": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "unidos para adorar": {
+      "genres": [
+        "Gospel"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "unisonic": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "unleash the archers": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "uns e outros": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "usher": {
+      "genres": [
+        "R&B"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "vairo": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "van canto": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "van halen": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "velvet revolver": {
+      "genres": [
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "vended": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "venom": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "vgly": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "vicente amigo": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "vicente fernandez": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "victor and leo": {
+      "genres": [
+        "Sertanejo"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "victor garcia": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "victor valverde": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "vigiland": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "vini vici": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "vision divine": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "vitas": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "vola": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "volbeat": {
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "vytinho ng": {
+      "genres": [
+        "Funk"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "w a s p": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "war": {
+      "genres": [
+        "Soul",
+        "Rock"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "wc no beat": {
+      "genres": [
+        "Funk",
+        "Hip-Hop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "weird genius": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "wesley safadao": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "wham": {
+      "genres": [
+        "Pop"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "whitney houston": {
+      "genres": [
+        "Pop",
+        "R&B",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "wiener johann strauss orchester": {
+      "genres": [
+        "Classical"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "will sparks": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "willie colon": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "wisin and yandel": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "xand aviao": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "xavi": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "yamandu costa": {
+      "genres": [
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "yame": {
+      "genres": [
+        "Hip-Hop",
+        "Rap",
+        "Soul"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "yandel": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "yelsid": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "yngwie malmsteen": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "young chang mc": {
+      "genres": [
+        "Reggae"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ysrael barajas": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "yung gravy": {
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "zakk sabbath": {
+      "genres": [
+        "Metal"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ze felipe": {
+      "genres": [
+        "Sertanejo"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": null
+    },
+    "ze neto and cristiano": {
+      "genres": [
+        "Sertanejo"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ze ramalho": {
+      "genres": [
+        "Rock",
+        "MPB"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "ze vaqueiro": {
+      "genres": [
+        "Forró"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "zeca pagodinho": {
+      "genres": [
+        "Samba"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "zero": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "zezeeluciano": {
+      "genres": [
+        "Sertanejo"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "zezo": {
+      "genres": [
+        "Other"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "zion and lennox": {
+      "genres": [
+        "Latin"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "zombie nation": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    },
+    "zwe1hvndxr": {
+      "genres": [
+        "Electronic"
+      ],
+      "source": "ai",
+      "status": "inferred",
+      "reviewed_by": "second_ai"
+    }
+  }
 }
