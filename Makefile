@@ -5,9 +5,9 @@ PY := $(VENV)/bin/python
 PIP := $(VENV)/bin/pip
 ENV_FILE := .env
 
-.PHONY: help venv install install-deezer deezer-login deezer-run deezer-cdp deezer-publish deezer-backup consolidate consolidate-publish consolidate-backup check run youtube-run youtube-backup publish backup retry-drive test clean clean-all
+.PHONY: help venv install install-deezer deezer-login deezer-run deezer-cdp deezer-publish deezer-backup consolidate consolidate-publish consolidate-backup genres-validate genres-pending genres-review check run youtube-run youtube-backup publish backup retry-drive test clean clean-all
 help:
-	@echo "make run (YouTube + Deezer + unified + publish) | make youtube-run | make deezer-cdp | make consolidate | make test"
+	@echo "make run (YouTube + Deezer + unified + publish) | make youtube-run | make deezer-cdp | make consolidate | make genres-pending | make test"
 install-deezer: venv
 	$(PIP) install playwright
 	$(VENV)/bin/playwright install chromium
@@ -26,6 +26,12 @@ consolidate: venv
 consolidate-publish: venv
 	set -a; if test -f "$(ENV_FILE)"; then source "$(ENV_FILE)"; fi; set +a; $(PY) publish_backups.py --provider consolidated
 consolidate-backup: consolidate consolidate-publish
+genres-validate: venv
+	$(PY) genres.py validate
+genres-pending: venv
+	$(PY) genres.py pending
+genres-review: venv
+	$(PY) genres.py review
 venv:
 	@test -d "$(VENV)" || $(PYTHON) -m venv "$(VENV)"
 install: venv
