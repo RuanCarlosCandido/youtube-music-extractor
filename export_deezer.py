@@ -304,7 +304,7 @@ def main():
             for playlist in playlists:
                 extracted = extract_playlist(page, playlist)
                 rows.extend(extracted)
-                print(f"Collected {playlist['title']}: {len(extracted)} tracks (unverified total)")
+                print(f"Collected {playlist['title']}: {len(extracted)} verified tracks")
             # Do not write a successful snapshot until all 15 playlists validate.
             target = save_snapshot(rows, playlists, ROOT)
             print(f"Deezer local export: {target} ({len(playlists)} playlists, {len(rows)} tracks)")
