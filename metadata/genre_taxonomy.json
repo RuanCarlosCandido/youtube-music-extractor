@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "genres": [
+    "Metal", "Rock", "Pop", "Forró", "Samba", "Pagode", "Sertanejo",
+    "Funk", "Hip-Hop", "Rap", "R&B", "Soul", "Blues", "Jazz",
+    "Electronic", "Reggae", "Gospel", "Classical", "MPB",
+    "Bossa Nova", "Punk", "Country", "Folk", "Latin", "Other"
+  ]
+}
